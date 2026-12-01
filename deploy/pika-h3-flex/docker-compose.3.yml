@@ -6,6 +6,10 @@
 #
 # 离线挂载/环境变量与本目录 docker-compose.0.yml 逐字一致（改一处要同步四份）。
 # 请求契约：num_inference_steps=6，不写 flow_shift，不用 quality:"high"。
+#
+# 掉线取证：本文件底部自带 monitor 服务，只盯 video-p-3，产物在
+#   /model_nas/models/wmd/lh/monitor_logs/docker-compose.3.yml-<开始时间>.log
+#
 
 name: pika-h3-flex-3
 
@@ -93,3 +97,56 @@ services:
       retries: 10
       # 与 docker-compose.0.yml 一致：宽限期 60 分钟
       start_period: 3600s
+
+  # ── 掉线取证监控：只盯本文件的 video-p-3，把「为什么会掉」的证据写进一个文件 ──
+  # 只读 docker.sock + 宿主 dmesg，不占 GPU、不碰模型；脚本见 ./monitor/monitor.sh
+  # 产物：<MONITOR_LOG_DIR>/docker-compose.3.yml-<监控启动时间 YYYYmmdd-HHMMSS>.log
+  # 注意：它属于 pika-h3-flex-3 项目，`docker compose -f docker-compose.3.yml down`
+  #       只停本实例和本监控；整机/dockerd 重启后会另开一个新日志文件。
+  monitor:
+    # 纯离线：不 pull 任何镜像，复用本机已有的 video-sglang:dev（与实例同一个镜像，
+    # 层共享、不额外占盘）。要换别的本地镜像：docker images 里挑一个带 sh/awk/grep 的，
+    # export MONITOR_IMAGE=<镜像名> 再 up。pull_policy: never 保证绝不去碰 registry。
+    image: ${MONITOR_IMAGE:-video-sglang:dev}
+    pull_policy: never
+    container_name: video-p-monitor-3
+    restart: unless-stopped
+    # 只为了能读宿主内核日志（OOM-Kill / GPU Xid）；若集群禁止 privileged 可去掉，
+    # 脚本会自动退化为「容器退出时抓 dmesg」。
+    privileged: true
+    pid: host
+
+    # 写日志用的身份：默认 root(0:0)，本地盘和不带 root_squash 的 NFS 都能写。
+    # 若 /model_nas 是 NFS 且开了 root_squash（容器 root 被映射成 nobody，写不进去），
+    # 改为宿主真实用户：export MONITOR_UID=1000 MONITOR_GID=1000 再 up，
+    # 并确保该用户对 monitor_logs 目录有写权限。
+    user: "${MONITOR_UID:-0}:${MONITOR_GID:-0}"
+
+    entrypoint: ["/bin/sh", "/monitor.sh"]
+
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - LOG_DIR=/monitor_logs
+      # 日志文件名前缀：docker-compose.3.yml-<启动时刻>.log
+      - MONITOR_TAG=docker-compose.3.yml
+      # 本监控只盯本文件的实例（写死，避免外部环境变量把四个监控改成同一目标）
+      - MONITOR_TARGETS=video-p-3
+      - MONITOR_INTERVAL=${MONITOR_INTERVAL:-30}
+
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${MONITOR_LOG_DIR:-/model_nas/models/wmd/lh/monitor_logs}:/monitor_logs:rw
+      - ./monitor/monitor.sh:/monitor.sh:ro
+      # 纯离线：镜像里一般没有 docker 客户端，直接挂宿主机的静态二进制。
+      # 宿主 which docker 不在 /usr/bin/docker 时，用 MONITOR_DOCKER_BIN 指过去。
+      - ${MONITOR_DOCKER_BIN:-/usr/bin/docker}:/usr/local/bin/docker:ro
+      # 让容器里的 date 用宿主机时区
+      - /etc/localtime:/etc/localtime:ro
+      - /usr/share/zoneinfo:/usr/share/zoneinfo:ro
+
+    # 监控容器自身没什么输出，顺手限一下，别让 json-file 把宿主盘写满
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "2"
