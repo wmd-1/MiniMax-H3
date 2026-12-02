@@ -92,7 +92,7 @@ services:
 
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:30010/health').status==200 else 1)"]
-      interval: 30s
+      interval: 600s
       timeout: 30s
       retries: 10
       # 与 docker-compose.0.yml 一致：宽限期 60 分钟

@@ -66,6 +66,7 @@ services:
       - 0.0.0.0
       - --port
       - "30010"
+      - --enable-metrics
 
     volumes:
       - ${PIKA_HF_CACHE_DIR:-/model_nas/hf-cache}:/hf-cache:rw
@@ -100,7 +101,7 @@ services:
 
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:30010/health').status==200 else 1)"]
-      interval: 30s
+      interval: 600s
       timeout: 30s
       # 宽限期后仍失败的容忍次数：10 × 30s ≈ 5 分钟缓冲
       retries: 10
