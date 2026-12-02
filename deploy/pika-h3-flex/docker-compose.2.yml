@@ -1,0 +1,153 @@
+# Pika-Labs/Pika-H3-Flex — SGLang（dev）· 实例 2 ｜ GPU 4,5 → 宿主 30052
+#
+# 【暂不部署】GPU 4,5 另作他用时不启动本文件即可；将来启用：
+#   docker compose -f docker-compose.2.yml up -d
+# ⚠️ 前提：实例 0 已 healthy（物化产物已落盘），否则并发物化会撞 <hash>.tmp 错误。
+#
+# 离线挂载/环境变量与本目录 docker-compose.0.yml 逐字一致（改一处要同步四份）。
+# 请求契约：num_inference_steps=6，不写 flow_shift，不用 quality:"high"。
+#
+# 掉线取证：本文件底部自带 monitor 服务，只盯 video-p-2，产物在
+#   /model_nas/models/wmd/lh/monitor_logs/docker-compose.2.yml-<开始时间>.log
+#
+
+name: pika-h3-flex-2
+
+services:
+  minimax-h3-2:
+    image: video-sglang:dev
+    build:
+      context: ../images
+      dockerfile: Dockerfile.sglang-dev
+    container_name: video-p-2
+
+    ipc: host
+    pid: host
+    shm_size: 512gb
+    restart: unless-stopped
+
+    mem_limit: ${H3_SGL_MEM_LIMIT:-384g}
+    memswap_limit: ${H3_SGL_MEMSWAP_LIMIT:-386g}
+    mem_swappiness: 0
+    mem_reservation: ${H3_SGL_MEM_RESERVATION:-256g}
+
+    command:
+      - sglang
+      - serve
+      - --model-path
+      - Pika-Labs/Pika-H3-Flex
+      - --model-variant
+      - ref2va
+      - --num-gpus
+      - "2"
+      - --tp-size
+      - "2"
+      - --ulysses-degree
+      - "1"
+      - --performance-mode
+      - memory
+      - --layerwise-offload-components
+      - dit,text_encoder,vae
+      - --dit-offload-prefetch-size
+      - "1"
+      - --dit-layerwise-resident-layers
+      - "24"
+      - --enable-torch-compile
+      - "false"
+      - --host
+      - 0.0.0.0
+      - --port
+      - "30010"
+      - --enable-metrics
+
+    volumes:
+      - ${PIKA_HF_CACHE_DIR:-/model_nas/hf-cache}:/hf-cache:rw
+      - ${PIKA_MODEL_DIR:-/model_nas/models/minimax_models/Pika-H3-Flex}:/hf-cache/hub/models--Pika-Labs--Pika-H3-Flex/snapshots/3ff166447d5edb1406107ab8370c42000ce173e4:ro
+      - ${H3_BASE_DIR:-/model_nas/models/MiniMax-H3}:/hf-cache/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe:ro
+      - ${H3_BASE_DIR:-/model_nas/models/MiniMax-H3}:/models/MiniMax-H3:ro
+      - ./overlay:/models/Pika-H3-Flex-overlay:ro
+      - ${PIKA_CACHE_DIR:-/model_nas/sglang-cache/pika}:/sglang-cache/pika:rw
+      - /data/minimax-h3:/data/minimax-h3:ro
+
+    environment:
+      - HF_HOME=/hf-cache
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+      - PIKA_H3_LOCAL_BASE=/models/MiniMax-H3
+      - SGLANG_DIFFUSION_CACHE_ROOT=/sglang-cache/pika
+      - 'SGLANG_DIFFUSION_MODEL_OVERLAY_REGISTRY={"Pika-Labs/Pika-H3-Flex":{"overlay_repo_id":"/models/Pika-H3-Flex-overlay","overlay_revision":"2d8d5e4d81d2ad0ba4b0bbcf7049231bfbe3e9c2","source_revision":"3ff166447d5edb1406107ab8370c42000ce173e4"}}'
+      - PYTHONDONTWRITEBYTECODE=1
+      - SGLANG_HEALTH_CHECK_TIMEOUT=120
+
+    ports:
+      - "30052:30010"
+
+    deploy:
+      resources:
+        reservations:
+          memory: ${H3_SGL_MEM_RESERVATION:-256g}
+          devices:
+            - driver: nvidia
+              device_ids: ["4", "5"]
+              capabilities: [gpu]
+
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:30010/health').status==200 else 1)"]
+      interval: 600s
+      timeout: 30s
+      retries: 10
+      # 与 docker-compose.0.yml 一致：宽限期 60 分钟
+      start_period: 3600s
+
+  # ── 掉线取证监控：只盯本文件的 video-p-2，把「为什么会掉」的证据写进一个文件 ──
+  # 只读 docker.sock + 宿主 dmesg，不占 GPU、不碰模型；脚本见 ./monitor/monitor.sh
+  # 产物：<MONITOR_LOG_DIR>/docker-compose.2.yml-<监控启动时间 YYYYmmdd-HHMMSS>.log
+  # 注意：它属于 pika-h3-flex-2 项目，`docker compose -f docker-compose.2.yml down`
+  #       只停本实例和本监控；整机/dockerd 重启后会另开一个新日志文件。
+  monitor:
+    # 纯离线：不 pull 任何镜像，复用本机已有的 video-sglang:dev（与实例同一个镜像，
+    # 层共享、不额外占盘）。要换别的本地镜像：docker images 里挑一个带 sh/awk/grep 的，
+    # export MONITOR_IMAGE=<镜像名> 再 up。pull_policy: never 保证绝不去碰 registry。
+    image: ${MONITOR_IMAGE:-video-sglang:dev}
+    pull_policy: never
+    container_name: video-p-monitor-2
+    restart: unless-stopped
+    # 只为了能读宿主内核日志（OOM-Kill / GPU Xid）；若集群禁止 privileged 可去掉，
+    # 脚本会自动退化为「容器退出时抓 dmesg」。
+    privileged: true
+    pid: host
+
+    # 写日志用的身份：默认 root(0:0)，本地盘和不带 root_squash 的 NFS 都能写。
+    # 若 /model_nas 是 NFS 且开了 root_squash（容器 root 被映射成 nobody，写不进去），
+    # 改为宿主真实用户：export MONITOR_UID=1000 MONITOR_GID=1000 再 up，
+    # 并确保该用户对 monitor_logs 目录有写权限。
+    user: "${MONITOR_UID:-0}:${MONITOR_GID:-0}"
+
+    entrypoint: ["/bin/sh", "/monitor.sh"]
+
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - LOG_DIR=/monitor_logs
+      # 日志文件名前缀：docker-compose.2.yml-<启动时刻>.log
+      - MONITOR_TAG=docker-compose.2.yml
+      # 本监控只盯本文件的实例（写死，避免外部环境变量把四个监控改成同一目标）
+      - MONITOR_TARGETS=video-p-2
+      - MONITOR_INTERVAL=${MONITOR_INTERVAL:-30}
+
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${MONITOR_LOG_DIR:-/model_nas/models/wmd/lh/monitor_logs}:/monitor_logs:rw
+      - ./monitor/monitor.sh:/monitor.sh:ro
+      # 纯离线：镜像里一般没有 docker 客户端，直接挂宿主机的静态二进制。
+      # 宿主 which docker 不在 /usr/bin/docker 时，用 MONITOR_DOCKER_BIN 指过去。
+      - ${MONITOR_DOCKER_BIN:-/usr/bin/docker}:/usr/local/bin/docker:ro
+      # 让容器里的 date 用宿主机时区
+      - /etc/localtime:/etc/localtime:ro
+      - /usr/share/zoneinfo:/usr/share/zoneinfo:ro
+
+    # 监控容器自身没什么输出，顺手限一下，别让 json-file 把宿主盘写满
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "2"
