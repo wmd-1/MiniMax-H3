@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Picture 2> is the first 安全逃生演练 photo (1-7-1.jpg), displayed unchanged as a static still inside the central panel.
+<Picture 3> is the second 安全逃生演练 photo (1-7-2.jpg), displayed unchanged as a static still inside the central panel.
+<Picture 4> is the third 安全逃生演练 photo (1-7-3.jpg), displayed unchanged as a static still inside the central panel.
+<Picture 5> is the fourth 安全逃生演练 photo (1-7-4.jpg), displayed unchanged as a static still inside the central panel.
+
+summary:
+[reference generation] The target video is a 14-second single-shot presentation layout. <Subject 1> stands in the lower-left corner and describes the escape-skills training activity, while the central panel cycles through <Picture 2> to <Picture 5> as a four-photo slideshow over a blurred, blue-tinted copy of the current photo.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the entrance fade, waving hand, and lip movement are added.
+<Picture 2> ([Shot 1], 00:00.000–00:03.500): fully_preserved - the photo is shown unchanged as a static still inside the central panel, with only a slow uniform scale-up.
+<Picture 3> ([Shot 1], 00:03.500–00:07.000): fully_preserved - the photo is shown unchanged as a static still inside the central panel, with only a slow uniform scale-up.
+<Picture 4> ([Shot 1], 00:07.000–00:10.500): fully_preserved - the photo is shown unchanged as a static still inside the central panel, with only a slow uniform scale-up.
+<Picture 5> ([Shot 1], 00:10.500–00:14.000): fully_preserved - the photo is shown unchanged as a static still inside the central panel, with only a slow uniform scale-up.
+
+detailed_description:
+The target video is a 16:9 presentation-style layout in a clean, bright corporate-review visual style with a blue color scheme, combining one cartoon host with still activity photos. Apart from the watermark and subtitle bar described below, no text appears anywhere in the frame, and no dialogue subtitles are shown.
+[Shot 1] The camera holds a static shot. The full-frame background is a heavily blurred, slightly enlarged copy of the photo currently on display, tinted with a soft blue wash (#1E5EFF at about 15% opacity). In the center, between roughly 15% and 85% of the frame height and spanning the middle 60% of its width, a rounded-corner panel with a 16 px radius and a soft drop shadow shows <Picture 2> sharply from the first frame. Pale-blue and white light specks drift slowly across the whole frame at about 25% opacity. On-screen text is rendered in clean, bold Chinese sans-serif, stays sharp and completely still for the whole shot, and consists of exactly two elements: a 24 px watermark at about 70% opacity in the top-left corner reading "个金部/消保部/数经中心行员/派遣员工工会活动回顾"; and a 28 px line of deep-blue text on a light-blue (#E8F1FF) rounded bar centered in the top band reading "活动时间：10月23日 ｜ 参与人数：147人 ｜ 覆盖率：100%". No other text appears. The bottom 14% of the frame stays clean and empty, with no dialogue subtitles. <Subject 1>, the cartoon host 姣姣, fades in within the first 0.4 seconds in the lower-left corner, occupying roughly the left 20% of the width and the lower 45% of the height, and never leaves that spot. She gives a small friendly wave during the first second, then lowers her hand, looks toward the viewer, and speaks with natural lip sync in a warm, friendly female voice at a relaxed, moderate pace with clear articulation (S1): <d>[Chinese] 十月二十三号的安全逃生技能提升活动，让大家把救命本领练在平时，一百四十七名小伙伴参与，实现防毒面具部门员工全覆盖。</d> While she speaks, the photo inside the panel slowly scales up from 100% toward 106%, and its content stays completely still and unchanged, with no distortion, no motion inside the photo, and no added elements. At 00:03.500, 00:07.000, and 00:10.500, the panel content crossfades over about 0.4 seconds in turn to <Picture 3>, <Picture 4>, and <Picture 5>; each photo is shown as a completely static still with the same slow scale-up, and the blurred background changes to a blurred copy of the new photo at each switch. After the last word, she closes her mouth, keeps a gentle smile, and gives a small wave until the video ends.
+
+overall_soundscape:
+A quiet, soft room tone runs throughout, with a faint airy shimmer as the light specks drift and a soft whoosh at each photo change. No other physical sounds.
+
+non_diegetic_music:
+A light, upbeat instrumental at about 110 BPM with plucked synth tones, soft hand claps, and a bright marimba-like melody, playing at low volume under the voice from start to finish.

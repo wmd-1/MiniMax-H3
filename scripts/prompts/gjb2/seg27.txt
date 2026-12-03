@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 2> is the cartoon host 小鹿 in <Picture 2> (xiaolu.png). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+
+summary:
+[reference generation] The target video is an 8-second single-shot closing layout on a deep-blue and gold background. <Subject 1> stands in the lower-left corner and <Subject 2> in the lower-right corner, both smiling and waving gently, while the central area of the frame stays large, clean, and empty. Nobody speaks.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the waving hand is added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - 小鹿's appearance, proportions, outfit, and line style are kept exactly as in <Picture 2>; only the waving hand is added.
+
+detailed_description:
+The target video uses a clean, bright corporate-event visual style with a deep-blue and gold color scheme, soft cinematic lighting, and two cartoon hosts composited over an abstract background. The only on-screen text is the closing title described below; no dialogue subtitles appear anywhere in the frame.
+[Shot 1] The camera holds a static shot. A large closing title in clean, bold white Chinese sans-serif with a soft golden glow is centered in the clean central area, reading "数智赋能个金 运动凝聚人心——2026年度个金部/消保部/数经中心趣味运动会正式开始！"; it fades in smoothly over the first second and then stays sharp and completely still until the end. The background is a calm deep-blue gradient with a wide, soft golden halo spreading slowly from the center, thin golden light beams rising gently from the bottom edge, and fine golden particles floating upward at a slow, steady pace; the light gradually settles toward the end. The central area, between roughly 15% and 85% of the frame height and spanning the middle 60% of the width, stays completely clean and uncluttered for the whole duration, with no figures or objects inside it. <Subject 1>, the cartoon host 姣姣, stands in the lower-left corner from the first frame, occupying roughly the left 20% of the width and the lower 45% of the height, smiling with her mouth closed and waving gently at the viewer with one hand. <Subject 2>, the cartoon host 小鹿, stands in the lower-right corner from the first frame, occupying roughly the right 20% of the width and the lower 45% of the height, also smiling with her mouth closed and waving gently. Neither host changes position, and both keep waving in a slow, easy rhythm until the video ends.
+
+overall_soundscape:
+A low, warm airy hum accompanies the rising light beams and floating particles, gradually thinning out toward the end. No voices or other physical sounds.
+
+non_diegetic_music:
+A soaring orchestral-electronic cue with brass, strings, and a steady percussion pulse, holding at a moderate volume and then fading out smoothly over the final two seconds.

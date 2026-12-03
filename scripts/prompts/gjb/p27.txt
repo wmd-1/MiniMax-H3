@@ -1,0 +1,27 @@
+subject_definitions:
+<Subject 1> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 2-7-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 2-7-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 2-7-3.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 4> is 2-7-4.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 5> is 2-7-5.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The cooking-competition segment: <Subject 1> narrates on camera with relish while the centered panel cycles through five clean still photographs of the contest and its dishes.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and one lively gesture are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:01.900): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:01.900–00:03.800): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:03.800–00:05.700): fully_preserved - displayed as-is.
+<Picture 4> ([Shot 1] center panel, 00:05.700–00:07.600): fully_preserved - displayed as-is.
+<Picture 5> ([Shot 1] center panel, 00:07.600–00:09.500): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF and a warm, appetising energy. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands alone in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a lively, mouth-watering expression. <Picture 1> fills the centered rounded panel and the panel cross-dissolves to <Picture 2> at 00:01.900, <Picture 3> at 00:03.800, <Picture 4> at 00:05.700 and <Picture 5> at 00:07.600, with the presenter, panel frame and layout unchanged. <Subject 1> (S1) speaks in a bright, lively young female voice with a savouring lift on the cooking verbs, <d>[Chinese] 10月24日厨王争霸，小伙伴们大显身手，煎炒烹炸样样行，舌尖上的工会欢乐多多！</d> she makes one quick flipping gesture on the cooking phrase and closes with a delighted smile held through the final second. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

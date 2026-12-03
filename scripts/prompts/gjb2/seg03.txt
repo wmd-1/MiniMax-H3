@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Picture 2> is the second activity photo (1-1-2.jpg) of the 安全知识竞赛 scene, displayed unchanged as a static still inside the central panel.
+
+summary:
+[reference generation] The target video is an 11-second single-shot presentation layout. <Subject 1> stands in the lower-left corner and describes the first activity, while the central panel shows <Picture 2> as a static still with a slow push-in over a blurred, blue-tinted copy of the same photo.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the entrance fade, waving hand, and lip movement are added.
+<Picture 2> ([Shot 1], 00:00.000–00:11.000): fully_preserved - the photo is shown unchanged as a static still inside the central panel, with only a slow uniform scale-up.
+
+detailed_description:
+The target video is a 16:9 presentation-style layout in a clean, bright corporate-review visual style with a blue color scheme, combining one cartoon host with a still activity photo. Apart from the watermark and subtitle bar described below, no text appears anywhere in the frame, and no dialogue subtitles are shown.
+[Shot 1] The camera holds a static shot. The full-frame background is a heavily blurred, slightly enlarged copy of the photo on display, tinted with a soft blue wash (#1E5EFF at about 15% opacity). In the center, between roughly 15% and 85% of the frame height and spanning the middle 60% of its width, a rounded-corner panel with a 16 px radius and a soft drop shadow shows <Picture 2> sharply from the first frame; over the full duration the photo inside the panel slowly scales up from 100% to 106%, while its content stays completely still and unchanged, with no distortion, no motion inside the photo, and no added elements. Pale-blue and white light specks drift slowly across the whole frame at about 25% opacity. On-screen text is rendered in clean, bold Chinese sans-serif, stays sharp and completely still for the whole shot, and consists of exactly two elements: a 24 px watermark at about 70% opacity in the top-left corner reading "个金部/消保部/数经中心行员/派遣员工工会活动回顾"; and a 28 px line of deep-blue text on a light-blue (#E8F1FF) rounded bar centered in the top band reading "活动时间：8月5日—8月14日 ｜ 参与人数：288人 ｜ 覆盖率：99.3%". No other text appears. The bottom 14% of the frame stays clean and empty, with no dialogue subtitles. <Subject 1>, the cartoon host 姣姣, fades in within the first 0.4 seconds in the lower-left corner, occupying roughly the left 20% of the width and the lower 45% of the height, and never leaves that spot. She gives a small friendly wave during the first second, then lowers her hand, looks toward the viewer, and speaks with natural lip sync in a warm, friendly female voice at a relaxed, moderate pace with clear articulation (S1): <d>[Chinese] 第一场"安全知识竞赛"，大家线上答题筑牢安全意识，288名小伙伴参与，覆盖率99.3%！</d> After the last word, she closes her mouth, keeps a gentle smile, and gives a small wave until the video ends.
+
+overall_soundscape:
+A quiet, soft room tone runs throughout, with a faint airy shimmer as the light specks drift. No other physical sounds.
+
+non_diegetic_music:
+A light, upbeat instrumental at about 110 BPM with plucked synth tones, soft hand claps, and a bright marimba-like melody, playing at low volume under the voice from start to finish.

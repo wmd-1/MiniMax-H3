@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Subject 2> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+
+summary:
+[reference generation] The target video is the opening of a corporate activity-recap film: a clean blue gradient background with drifting light particles fills the frame, then <Subject 1> fades in at the lower-left corner and <Subject 2> at the lower-right corner, both waving and introducing themselves to camera, with the center of the frame kept empty.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, face, hairstyle and outfit come from 姣姣.jpg; only a fade-in, waving, blinking and lip movement are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity, face, hairstyle and outfit come from 小鹿.png; only a fade-in, waving, blinking and lip movement are added.
+
+detailed_description:
+The target video uses a clean corporate motion-graphics look in a light-blue palette with #1E5EFF accents, soft cinematic lighting, and a calm, welcoming tone. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] The frame opens on an empty blue background, a soft gradient running from pale ice-blue at the edges to a deeper blue at the center, with fine light particles drifting slowly inward and a faint luminous band flowing across the upper third; the middle of the frame stays completely clear. At 00:02.000 <Subject 1> fades in at the lower-left corner from the waist up, occupying about one fifth of the frame width, and <Subject 2> fades in symmetrically at the lower-right corner at the same size. Both face the camera with a friendly smile and raise one hand in a small, natural wave. <Subject 1> (S1) says in a warm, friendly female voice at an easy, unhurried pace, <d>[Chinese] 哈喽，大家好，我是姣姣！</d> She lowers her hand, keeps smiling, and turns her head slightly toward <Subject 2>. <Subject 2> (S2) answers in a bright, lively young female voice at the same relaxed pace, <d>[Chinese] 大家好，我是小鹿！</d> She gives a small wave and settles, both presenters blinking naturally. The camera is locked off with no movement; the particle drift continues to the last frame.
+
+overall_soundscape:
+Soft, airy room tone with a faint high shimmer of drifting particles; no other sound events.
+non_diegetic_music:
+N/A

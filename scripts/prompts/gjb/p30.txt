@@ -1,0 +1,21 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Subject 2> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 主视觉.jpg, the sports-day key visual supplied by the client, displayed unaltered inside the centered screen panel.
+
+summary:
+[reference generation] The closing section opens: <Subject 1> at the lower-left and <Subject 2> at the lower-right speak in turn and then together, while <Picture 1> is shown unaltered in the centered rounded panel and the background is the same visual blurred and tinted deep blue with a warm golden light.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and a small gesture are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and a small wave are added.
+<Picture 1> ([Shot 1] center panel): fully_preserved - displayed as-is, no redrawing, no cropping of elements, no deformation, no added text.
+
+detailed_description:
+The target video shifts into a warmer, more ceremonial version of the recap layout: the full-frame background is <Picture 1> blurred at 30–40 px, scaled to 110% and overlaid with deep blue and a soft golden glow rising from the bottom edge; the centered rounded panel holds the sharp <Picture 1> with a soft drop shadow; the two presenters stand in the lower corners. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner and <Subject 2> in the lower-right corner, both from the waist up at about one fifth of the frame width each, facing the camera. <Picture 1> fills the centered rounded panel and breathes gently, a very slow push-in from 100% to 105% with a faint light sweep drifting across it. <Subject 1> (S1) speaks first in a warm, friendly female voice, softening into a reflective tone, <d>[Chinese] 重温完这一年的美好时光，今天，我们相聚在这里——</d> she opens one palm toward the panel and lets the clause hang. <Subject 2> (S2) answers immediately in a bright, lively young female voice with lifted energy, <d>[Chinese] 一起参加趣味运动会！</d> she raises a hand in a small celebratory gesture. The two then deliver the closing line together with matched timing and full energy, <d>[Chinese] 数智赋能个金，运动凝聚人心！</d> after which both keep smiling, <Subject 2> gives a light wave, and they hold that pose through the final two and a half seconds while the golden glow keeps drifting. The camera is locked off.
+
+overall_soundscape:
+A warm, airy room tone with a faint low shimmer from the golden glow; no other sound events.
+non_diegetic_music:
+N/A

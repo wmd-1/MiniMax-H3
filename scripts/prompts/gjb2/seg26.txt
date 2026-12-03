@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 2> is the cartoon host 小鹿 in <Picture 2> (xiaolu.png). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 3> is the cartoon leader figure 陈总 in <Picture 3> (chen-zong.jpg). Keep the figure's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 4> is the cartoon leader figure 宋总 in <Picture 4> (song-zong.jpg). Keep the figure's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 5> is the cartoon leader figure 李总 in <Picture 5> (li-zong.jpg). Keep the figure's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 6> is the cartoon leader figure 杜总 in <Picture 6> (du-zong.jpg). Keep the figure's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 7> is the cartoon leader figure 刘总 in <Picture 7> (liu-zong.jpg). Keep the figure's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 8> is the cartoon leader figure 王总 in <Picture 8> (wang-zong.jpg). Keep the figure's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+
+summary:
+[reference generation] The target video is an 8-second single-shot group greeting on a deep-blue and gold background. Six cartoon leader figures, <Subject 3> to <Subject 8>, slide in one after another and stand side by side in the center, waving, while <Subject 1> and <Subject 2> stay in the two lower corners. The six figures speak one short line together in unison without lip movement.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the waving hand is added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - 小鹿's appearance, proportions, outfit, and line style are kept exactly as in <Picture 2>; only the waving hand is added.
+<Subject 3> (appears in [Shot 1]): fully_preserved - 陈总's appearance, proportions, outfit, and line style are kept exactly as in <Picture 3>; only the slide-in and the waving hand are added.
+<Subject 4> (appears in [Shot 1]): fully_preserved - 宋总's appearance, proportions, outfit, and line style are kept exactly as in <Picture 4>; only the slide-in and the waving hand are added.
+<Subject 5> (appears in [Shot 1]): fully_preserved - 李总's appearance, proportions, outfit, and line style are kept exactly as in <Picture 5>; only the slide-in and the waving hand are added.
+<Subject 6> (appears in [Shot 1]): fully_preserved - 杜总's appearance, proportions, outfit, and line style are kept exactly as in <Picture 6>; only the slide-in and the waving hand are added.
+<Subject 7> (appears in [Shot 1]): fully_preserved - 刘总's appearance, proportions, outfit, and line style are kept exactly as in <Picture 7>; only the slide-in and the waving hand are added.
+<Subject 8> (appears in [Shot 1]): fully_preserved - 王总's appearance, proportions, outfit, and line style are kept exactly as in <Picture 8>; only the slide-in and the waving hand are added.
+
+detailed_description:
+The target video uses a clean, bright corporate-event visual style with a deep-blue and gold color scheme, soft cinematic lighting, and cartoon figures composited over an abstract background. No text or dialogue subtitles appear anywhere in the frame.
+[Shot 1] The camera holds a static shot. The background is a deep-blue gradient with golden and blue light beams rising slowly from the bottom edge, fine golden particles floating gently upward, and a wide soft halo spreading out from the center; the light moves slowly and calmly throughout. <Subject 1>, the cartoon host 姣姣, stands in the lower-left corner from the first frame, occupying roughly the left 20% of the width and the lower 45% of the height, smiling with her mouth closed. <Subject 2>, the cartoon host 小鹿, stands in the lower-right corner from the first frame, occupying roughly the right 20% of the width and the lower 45% of the height, also smiling with her mouth closed. Neither host changes position. Between 00:00.000 and 00:01.500, the six cartoon leader figures slide up into the central area one after another from left to right, each arriving about 0.25 seconds after the previous one and settling into a single evenly spaced row between roughly 25% and 80% of the frame height: <Subject 3> (陈总) on the far left, then <Subject 4> (宋总), <Subject 5> (李总), <Subject 6> (杜总), <Subject 7> (刘总), and <Subject 8> (王总) on the far right. All six stand upright with stable bodies and unchanged faces, and each raises one hand in a light, natural wave. At about 00:02.000, the six leader figures speak together in a confident mixed-group chorus in perfect unison at a moderate pace (S1): <d>[Chinese] 一起向未来！</d> while their lips remain completely closed and they keep waving. From about 00:03.500 to the end, the six figures, <Subject 1>, and <Subject 2> continue their gentle waving, the golden particles keep rising, and nobody speaks.
+
+overall_soundscape:
+A low, warm airy hum accompanies the rising light beams and floating particles. No voices other than the chorus and no other physical sounds.
+
+non_diegetic_music:
+A soaring orchestral-electronic cue with brass, strings, and a steady rising percussion pulse, holding at a moderate volume under the chorus and swelling slightly toward the end.

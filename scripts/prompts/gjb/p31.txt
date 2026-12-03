@@ -1,0 +1,32 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Subject 2> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+<Subject 3> is 陈总, the cartoon executive figure shown in 陈总.jpg, placed first from the left.
+<Subject 4> is 宋总, the cartoon executive figure shown in 宋总.jpg, placed second from the left.
+<Subject 5> is 李总, the cartoon executive figure shown in 李总.jpg, placed third from the left.
+<Subject 6> is 杜总, the cartoon executive figure shown in 杜总.jpg, placed fourth from the left.
+<Subject 7> is 刘总, the cartoon executive figure shown in 刘总.jpg, placed fifth from the left.
+<Subject 8> is 王总, the cartoon executive figure shown in 王总.jpg, placed sixth from the left.
+Every one of <Subject 3> to <Subject 8> keeps the cartoon style, face, proportions and outfit of its own reference image exactly, with no added, removed or redesigned features.
+
+summary:
+[reference generation] The leadership greeting: on a deep-blue background with golden light rising from below, <Subject 3> to <Subject 8> slide in as a horizontal row of six cartoon figures and wave, while <Subject 1> stays at the lower-left corner and <Subject 2> at the lower-right; the six figures deliver one line in unison without lip sync.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only a light wave and blinking are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only a light wave and blinking are added.
+<Subject 3> ([Shot 1] leftmost of the row): fully_preserved - cartoon style, face and outfit follow 陈总.jpg; only a slide-in and a gentle wave are added.
+<Subject 4> ([Shot 1] second from left): fully_preserved - cartoon style, face and outfit follow 宋总.jpg; only a slide-in and a gentle wave are added.
+<Subject 5> ([Shot 1] third from left): fully_preserved - cartoon style, face and outfit follow 李总.jpg; only a slide-in and a gentle wave are added.
+<Subject 6> ([Shot 1] fourth from left): fully_preserved - cartoon style, face and outfit follow 杜总.jpg; only a slide-in and a gentle wave are added.
+<Subject 7> ([Shot 1] fifth from left): fully_preserved - cartoon style, face and outfit follow 刘总.jpg; only a slide-in and a gentle wave are added.
+<Subject 8> ([Shot 1] rightmost of the row): fully_preserved - cartoon style, face and outfit follow 王总.jpg; only a slide-in and a gentle wave are added.
+
+detailed_description:
+The target video uses a ceremonial closing look: a deep-blue background with golden and blue beams of light rising from the bottom edge, fine light particles drifting upward and a broad soft halo spreading from the center, with the middle of the frame kept clear and cinematic. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] The frame opens on the empty deep-blue golden background. Between 00:00.000 and 00:01.500 the six cartoon figures slide in one after another from the left edge into a single horizontal row across the upper-middle of the frame, in this order: <Subject 3>, <Subject 4>, <Subject 5>, <Subject 6>, <Subject 7>, <Subject 8>, each arriving with a small settling bounce and then standing still, their bodies stable and faces unchanged. <Subject 1> stays at the lower-left corner and <Subject 2> at the lower-right corner throughout, both smiling and giving a light wave. At 00:01.800 <Subject 3> to <Subject 8> speak one line together as a single group voice (S3), warm and full, <d>[Chinese] 一起向未来！</d> their mouths do not move and no lip sync is performed; only a slight synchronized sway and one gentle raised-hand wave accompany the line. Everyone holds the pose, smiling, through the final three seconds while the golden particles keep rising. The camera is locked off with no movement.
+
+overall_soundscape:
+A deep, spacious ambience with a soft rising shimmer from the golden light; no other sound events.
+non_diegetic_music:
+N/A

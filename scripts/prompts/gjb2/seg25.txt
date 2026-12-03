@@ -1,0 +1,22 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 2> is the cartoon host 小鹿 in <Picture 2> (xiaolu.png). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Picture 3> is the 趣味运动会主视觉 (main-visual.jpg), displayed unchanged as the main image in the central panel with only a very slow push-in and a gentle breathing scale.
+
+summary:
+[reference generation] The target video is a 13-second single-shot two-host layout. <Subject 1> stands in the lower-left corner and <Subject 2> in the lower-right corner, both facing the viewer over a central panel that shows <Picture 3> with a very slow push-in. The hosts take turns speaking and finish with one line spoken together, then keep waving.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the waving hand and lip movement are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - 小鹿's appearance, proportions, outfit, and line style are kept exactly as in <Picture 2>; only the waving hand and lip movement are added.
+<Picture 3> ([Shot 1], 00:00.000–00:13.000): fully_preserved - the key visual is shown unchanged in the central panel, with only a very slow scale from 100% to 104% and no distortion or added elements.
+
+detailed_description:
+The target video uses a clean, bright corporate-event visual style with a blue color scheme, soft cinematic lighting, and two cartoon hosts composited on both sides of a central key visual. Apart from the text already inside the key visual itself and the watermark and subtitle bar described below, no text appears anywhere in the frame, and no dialogue subtitles are shown.
+[Shot 1] The camera holds a static shot. The full-frame background is a heavily blurred, slightly enlarged copy of <Picture 3>, tinted with a soft blue wash (#1E5EFF at about 15% opacity), with pale-blue and white light specks drifting slowly across the whole frame at about 25% opacity. In the center, between roughly 15% and 85% of the frame height and spanning the middle 60% of its width, a rounded-corner panel with a 16 px radius and a soft drop shadow shows <Picture 3>, the 趣味运动会 key visual, sharply from the first frame; over the full duration the key visual inside the panel very slowly scales up from 100% to 104% with a gentle breathing rhythm, and its content stays completely still and unchanged, with no distortion, no motion inside the image, and no added elements. On-screen text is rendered in clean, bold Chinese sans-serif and stays sharp and still for the whole shot: a 24 px watermark at about 70% opacity in the top-left corner reading "个金部/消保部/数经中心市场化员工工会活动回顾", and a 28 px line of deep-blue text on a light-blue (#E8F1FF) rounded bar centered in the top band reading "数智赋能个金 运动凝聚人心". No other text appears. The bottom 14% of the frame stays clean and empty, with no dialogue subtitles. <Subject 1>, the cartoon host 姣姣, stands in the lower-left corner from the first frame, occupying roughly the left 20% of the width and the lower 45% of the height. <Subject 2>, the cartoon host 小鹿, stands in the lower-right corner from the first frame, occupying roughly the right 20% of the width and the lower 45% of the height. Neither host changes position for the rest of the shot. From about 00:00.400, <Subject 1> looks at the viewer and speaks with natural lip sync in a warm, friendly female voice at a relaxed, moderate pace (S1): <d>[Chinese] 重温完这一年的美好时光，今天，我们相聚在这里——</d> At about 00:04.900, <Subject 2> speaks with natural lip sync in a lively, light female voice with a bright, cheerful tone at an easy, moderate pace (S2): <d>[Chinese] 一起参加趣味运动会！</d> At about 00:07.300, <Subject 1> and <Subject 2> turn slightly toward the viewer and speak together in unison (S1,S2): <d>[Chinese] 数智赋能个金，运动凝聚人心！</d> From about 00:10.000 to the end, both close their mouths, smile, and wave gently at the viewer while the key visual keeps its slow breathing push-in.
+
+overall_soundscape:
+A faint airy shimmer accompanies the drifting light specks. No other physical sounds.
+
+non_diegetic_music:
+A soaring orchestral-electronic cue with brass, strings, and a steady rising percussion pulse, entering with a short crescendo and then holding at a moderate volume under the voices.

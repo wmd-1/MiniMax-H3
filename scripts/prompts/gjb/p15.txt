@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-8-4.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-8-5.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 1-8-6.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The closing half of the tech-company exchange segment: <Subject 1> describes the submitted AI proposals and reports the participation figures on camera while the centered panel cycles through three clean still photographs.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and a nod are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:03.800): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:03.800–00:07.700): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:07.700–00:11.500): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video keeps the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera. <Picture 1> fills the centered rounded panel with a slow push-in from 100% to 106%. The panel cross-dissolves to <Picture 2> at 00:03.800 and to <Picture 3> at 00:07.700, with the presenter, panel frame and layout unchanged. <Subject 1> (S1) speaks in a warm, friendly female voice at an unhurried pace, <d>[Chinese] 小伙伴们还提交了运用AI推进零售业务的思考文稿，308名小伙伴参与，覆盖率99.6%！</d> she accents the key nouns with two small hand beats and gives a clear nod when the coverage figure lands, then holds a bright smile through the last second. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

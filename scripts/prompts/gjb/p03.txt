@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-1-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+
+summary:
+[reference generation] The first teaching segment of the recap: <Subject 1> stands in the lower-left corner and speaks to camera, while <Picture 1> is shown unchanged inside a centered rounded panel and the background is the same photo blurred and tinted with blue.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity, face, hairstyle and outfit come from 姣姣.jpg; only lip movement, blinking and a slight head tilt are added.
+<Picture 1> ([Shot 1] center panel): fully_preserved - the photograph is displayed as-is, with no redrawing, no cropping of people, no deformation and no added elements.
+
+detailed_description:
+The target video uses a clean corporate recap layout: a light-blue palette with #1E5EFF accents on #E8F1FF, a soft cinematic finish and a calm, trustworthy tone. The full-frame background is <Picture 1> blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded screen panel holds the sharp version of <Picture 1> with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up, occupying about one fifth of the frame width, body angled slightly toward the center and face to camera. <Picture 1> fills the centered rounded panel as a still image and pushes in very slowly from 100% to 106% across the shot. <Subject 1> (S1) speaks in a warm, friendly female voice at an unhurried pace, <d>[Chinese] 首先，由我带大家回顾行员/派遣员工的九场部门工会活动及总行机关工会系列活动！</d> Her lips and brow follow the speech precisely; she makes one small open-hand gesture toward the panel and gives a light nod on the final clause, then closes her mouth and holds a small smile for the last second. The camera is locked off; the only motion is the panel's slow push-in and the faint blue light drifting across the blurred background.
+
+overall_soundscape:
+Quiet indoor room tone throughout, with no other sound events.
+non_diegetic_music:
+N/A

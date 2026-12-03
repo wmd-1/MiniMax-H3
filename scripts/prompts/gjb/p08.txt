@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-4-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-4-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 1-4-3.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The opening of the Mid-Autumn sharing segment: <Subject 1> introduces the event and its dates on camera while the centered panel cycles through <Picture 1>, <Picture 2> and <Picture 3> as clean stills.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and a small gesture are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:02.700): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:02.700–00:05.300): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:05.300–00:08.000): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a warm-leaning light-blue palette with #1E5EFF accents on #E8F1FF. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a soft, warm expression. <Picture 1> fills the centered rounded panel with a slow push-in. At 00:02.700 the panel content cross-dissolves to <Picture 2> and at 00:05.300 to <Picture 3>, the presenter, the panel frame and the layout staying identical each time. <Subject 1> (S1) speaks in a warm, friendly female voice at a gentle, unhurried pace, <d>[Chinese] 9月24号到30号，"中秋阖家团圆快乐分享活动"温暖上线，</d> she softens her tone on the event name and makes one small open-hand gesture toward the panel, then closes her mouth and holds a quiet smile into the final frame. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

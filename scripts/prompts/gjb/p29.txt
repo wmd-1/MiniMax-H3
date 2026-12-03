@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 2-9-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 2-9-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 2-9-3.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 4> is 2-9-4.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 5> is 2-9-5.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 6> is 2-9-6.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The cycling segment and the last line of the market-staff half: <Subject 1> describes the ride on camera while the centered panel cycles through six clean still photographs with soft dissolves.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and two sweeping gestures are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:01.800): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:01.800–00:03.700): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:03.700–00:05.500): fully_preserved - displayed as-is.
+<Picture 4> ([Shot 1] center panel, 00:05.500–00:07.300): fully_preserved - displayed as-is.
+<Picture 5> ([Shot 1] center panel, 00:07.300–00:09.200): fully_preserved - displayed as-is.
+<Picture 6> ([Shot 1] center panel, 00:09.200–00:11.000): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF and a free, fast-moving energy. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands alone in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a bright, exhilarated expression. <Picture 1> fills the centered rounded panel and the panel cross-dissolves to <Picture 2> at 00:01.800, <Picture 3> at 00:03.700, <Picture 4> at 00:05.500, <Picture 5> at 00:07.300 and <Picture 6> at 00:09.200, each dissolve about 0.4 s, with the presenter, panel frame and layout unchanged throughout. <Subject 1> (S1) speaks in a bright, lively young female voice with a sense of forward motion, <d>[Chinese] 11月21日骑行活动，车轮飞转、御风而行，绿道上留下我们活力满满的身影！</d> she makes two small forward circling gestures on the riding phrases and closes with a bright, energetic smile held through the final two seconds. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

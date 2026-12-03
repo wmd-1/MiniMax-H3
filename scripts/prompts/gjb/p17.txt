@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-10-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-10-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 1-10-3.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The opening of the head-office union segment: <Subject 1> lists the year-round points-based activities on camera while the centered panel cycles through <Picture 1>, <Picture 2> and <Picture 3> as clean stills.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and two small listing gestures are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:03.500): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:03.500–00:07.000): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:07.000–00:10.500): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a warm, informative expression. <Picture 1> fills the centered rounded panel with a slow push-in. The panel cross-dissolves to <Picture 2> at 00:03.500 and to <Picture 3> at 00:07.000, with the presenter, panel frame and layout unchanged. <Subject 1> (S1) speaks in a warm, friendly female voice at an unhurried pace, counting the items with a light rhythmic lilt and a small open-palm beat on each, <d>[Chinese] 今年总行机关工会还开展了春节、妇女节、生日、健康管理季系列等送积分活动，合计约5100积分；</d> she keeps her hand raised slightly at the semicolon, signalling that more follows, and holds a steady expression through the last frame. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

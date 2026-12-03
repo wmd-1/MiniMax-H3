@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Subject 2> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+
+summary:
+[reference generation] The end card: on the deep-blue background with golden light, <Subject 1> at the lower-left and <Subject 2> at the lower-right wave to camera while the center of the frame stays completely empty for the closing titles to be added later.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only waving and blinking are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only waving and blinking are added.
+
+detailed_description:
+The target video uses a ceremonial end-card look: a deep-blue background with golden and blue beams rising from the bottom edge, fine golden particles drifting slowly upward and a soft halo spreading outward from the center, the middle third of the frame deliberately left empty and clean so titles can be laid over it later. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands at the lower-left corner and <Subject 2> at the lower-right corner, both from the waist up at about one fifth of the frame width, facing the camera with warm, happy smiles. They raise their hands and wave gently and repeatedly to the audience, blinking naturally, occasionally turning their heads slightly toward the center of the frame. Neither speaks; their mouths stay closed. The golden particles keep rising and the halo slowly expands through the final frame. The camera is locked off; no zoom, no pan, no other subject enters the frame.
+
+overall_soundscape:
+A deep, spacious ambience with a soft rising shimmer; no voices and no other sound events.
+non_diegetic_music:
+N/A

@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-9-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-9-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 1-9-3.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 4> is 1-9-4.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 5> is 1-9-5.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 6> is 1-9-6.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The walking-challenge segment: <Subject 1> reports the dates, the step target and the participation figures on camera while the centered panel cycles quickly through six clean still photographs.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and two small gestures are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:01.900): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:01.900–00:03.800): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:03.800–00:05.800): fully_preserved - displayed as-is.
+<Picture 4> ([Shot 1] center panel, 00:05.800–00:07.700): fully_preserved - displayed as-is.
+<Picture 5> ([Shot 1] center panel, 00:07.700–00:09.600): fully_preserved - displayed as-is.
+<Picture 6> ([Shot 1] center panel, 00:09.600–00:11.500): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF and a brisk, healthy energy. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a bright, energetic expression. <Picture 1> fills the centered rounded panel and the panel cross-dissolves in turn to <Picture 2> at 00:01.900, <Picture 3> at 00:03.800, <Picture 4> at 00:05.800, <Picture 5> at 00:07.700 and <Picture 6> at 00:09.600, each dissolve lasting about 0.4 s while the presenter, panel frame and layout stay identical. <Subject 1> (S1) speaks in a warm, friendly female voice with an upbeat rhythm, <d>[Chinese] 11月20号到25号的健步走活动，3000步打卡，313名小伙伴全员参与，一起迈步强身，共赴新程！</d> she lifts her hand briefly on the step target and finishes with a confident, forward-leaning smile held through the last second. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

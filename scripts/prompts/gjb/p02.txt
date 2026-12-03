@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Subject 2> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+
+summary:
+[reference generation] A direct continuation of the same blue opening frame: <Subject 1> at the lower-left and <Subject 2> at the lower-right speak one line each and then deliver the closing line together, holding their smiles and waving for the last two seconds with the center of the frame empty.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identical identity and framing to the reference image; only speech, blinking and a small gesture are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identical identity and framing to the reference image; only speech, blinking and a small gesture are added.
+
+detailed_description:
+The target video keeps the clean corporate motion-graphics look of the opening, with the same light-blue gradient background, drifting light particles and a clear empty center. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands at the lower-left corner from the waist up, about one fifth of the frame width, and <Subject 2> stands symmetrically at the lower-right corner, both already in place and facing the camera. <Subject 1> (S1) speaks first in a warm, friendly female voice, gesturing once with an open palm toward the empty center, <d>[Chinese] 这一年，工会为大家准备了丰富多彩的活动——</d> she lets the sentence trail off with a small nod. <Subject 2> (S2) picks up immediately in a bright, lively young female voice, and the two then speak the final line in unison with matched timing and energy, <d>[Chinese] 让我们一起重温这段美好时光吧！</d> Both keep their smiles, raise their hands in a light wave and hold that pose through the last two seconds while the particles keep drifting. The camera stays locked off; no zoom, no pan.
+
+overall_soundscape:
+Soft airy room tone with a faint particle shimmer continuing underneath both voices.
+non_diegetic_music:
+N/A

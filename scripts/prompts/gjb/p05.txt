@@ -1,0 +1,21 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-2-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-2-2.jpg, a second activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The AI-quiz segment: <Subject 1> reports on camera while the centered panel shows <Picture 1> and then cross-dissolves to <Picture 2>, with the blurred background following each photo.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and one small gesture are added.
+<Picture 1> ([Shot 1] center panel): fully_preserved - displayed as-is from the first frame to the dissolve.
+<Picture 2> ([Shot 1] center panel after the dissolve): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera. <Picture 1> fills the centered rounded panel, pushing in slowly from 100% to 106%. At 00:05.700 the panel content cross-dissolves softly over 0.5 s from <Picture 1> to <Picture 2> while the presenter, her position, the panel frame and the layout stay completely unchanged, and the blurred background dissolves to match the new photo. <Subject 1> (S1) speaks throughout in a warm, friendly female voice at an unhurried pace, <d>[Chinese] 同期开启的"AI科技知识竞赛"，边答题边学AI新知识，287名小伙伴参与，覆盖率98.9%！</d> She tilts her head slightly on the event name, opens one hand toward the panel on the second clause, and gives a small nod when the coverage figure lands, then smiles and holds through the final second. The camera is locked off; only the panel push-in and the dissolve move.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

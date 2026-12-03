@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 2> is the cartoon host 小鹿 in <Picture 2> (xiaolu.png). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+
+summary:
+[reference generation] The target video is a 5-second single-shot host handoff on a soft blue background. <Subject 1> waves goodbye from the lower-left corner while <Subject 2> fades in at the lower-right corner; a full-screen sweep of light passes across the frame, after which only <Subject 2> remains, now standing in the lower-left corner.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], 00:00.000–00:02.500): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the waving hand and the fade-out are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - 小鹿's appearance, proportions, outfit, and line style are kept exactly as in <Picture 2>; only the fade-in, the change of corner during the light sweep, and the waving hand are added.
+
+detailed_description:
+The target video uses a clean, bright corporate-event visual style with a blue color scheme and soft lighting, with two cartoon hosts composited over an abstract background. The only on-screen text is the top-left watermark described below; no dialogue subtitles appear anywhere in the frame.
+[Shot 1] The camera holds a static shot. A 24 px watermark in clean Chinese sans-serif at about 70% opacity sits in the top-left corner from the first frame, reading "个金部/消保部/数经中心行员/派遣员工工会活动回顾"; at 00:02.500, as the light sweep passes, it changes to read "个金部/消保部/数经中心市场化员工工会活动回顾" and then stays sharp and still until the end. The background is a smooth gradient from light blue at the edges toward deep blue (#1E5EFF) in the middle, with a few pale-blue and white light specks drifting slowly across the frame at about 25% opacity; the central area of the frame stays clean and uncluttered. From the first frame, <Subject 1>, the cartoon host 姣姣, stands in the lower-left corner, occupying roughly the left 20% of the width and the lower 45% of the height, waving slowly at the viewer in farewell. <Subject 2>, the cartoon host 小鹿, fades in over the first 1.5 seconds in the lower-right corner, occupying roughly the right 20% of the width and the lower 45% of the height, and waves gently. Both keep their mouths closed and neither speaks. At 00:01.500, a broad soft band of white light sweeps across the whole frame from left to right over about 1 second, briefly brightening everything it passes. While the light covers the frame, <Subject 1> fades out completely and <Subject 2> disappears from the lower-right corner. By 00:02.500, the light has passed, the frame returns to its normal brightness, <Subject 1> is gone, and <Subject 2> now stands in the lower-left corner, in the same size as before, smiling and waving gently at the viewer until the video ends.
+
+overall_soundscape:
+A faint airy shimmer accompanies the drifting light specks, with a soft swelling whoosh during the light sweep. No voices or other physical sounds.
+
+non_diegetic_music:
+A light, upbeat instrumental at about 110 BPM with plucked synth tones, soft hand claps, and a bright marimba-like melody, playing without any voice underneath from start to finish.

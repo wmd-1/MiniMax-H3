@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the cartoon host 姣姣 in <Picture 1> (jiaojiao.jpg). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+<Subject 2> is the cartoon host 小鹿 in <Picture 2> (xiaolu.png). Keep the character's appearance, proportions, outfit, and line style exactly as in the reference, with no added details.
+
+summary:
+[reference generation] The target video is a 15-second single-shot opening on a bright blue tech-style background. <Subject 1> fades in at the lower-left corner and <Subject 2> at the lower-right corner, each waving to the viewer, while soft light particles gather toward a clean, empty center. The two hosts take turns greeting the audience and finish with one line spoken together.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - 姣姣's appearance, proportions, outfit, and line style are kept exactly as in <Picture 1>; only the entrance fade, waving hand, and lip movement are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - 小鹿's appearance, proportions, outfit, and line style are kept exactly as in <Picture 2>; only the entrance fade, waving hand, and lip movement are added.
+
+detailed_description:
+The target video uses a clean, bright corporate-event visual style with a blue color scheme, soft cinematic lighting, and two cartoon hosts composited over an abstract background. The only on-screen text is the theme title described below; no watermark and no dialogue subtitles appear anywhere in the frame.
+[Shot 1] The camera holds a static shot. The only on-screen text is a 36 px white theme title in clean, bold Chinese sans-serif, centered in the top band and reading "2026年度个金部/消保部/数经中心工会活动回顾"; it fades in smoothly between 00:00.000 and 00:02.000, then stays sharp and completely still until the end. The background is a smooth gradient from light blue at the edges toward deep blue (#1E5EFF) in the middle, with thin light ribbons flowing gently across it and soft white and pale-blue light particles drifting slowly from the edges toward the center; the central area of the frame stays large, clean, and uncluttered. <Subject 1>, the cartoon host 姣姣, fades in over the first 0.8 seconds in the lower-left corner, occupying roughly the left 20% of the width and the lower 45% of the height, and waves at the viewer with one hand. <Subject 2>, the cartoon host 小鹿, fades in over the same interval in the lower-right corner, occupying roughly the right 20% of the width and the lower 45% of the height, and also waves. Neither host changes position for the rest of the shot. From about 00:01.500, <Subject 1> lowers her hand, looks at the viewer, and speaks with natural lip sync in a warm, friendly female voice at a relaxed, moderate pace (S1): <d>[Chinese] 哈喽，大家好，我是姣姣！</d> At about 00:04.000, <Subject 2> speaks with natural lip sync in a lively, light female voice with a bright, cheerful tone at an easy, moderate pace (S2): <d>[Chinese] 大家好，我是小鹿！</d> At about 00:06.300, <Subject 1> (S1) continues in the same warm voice, <d>[Chinese] 这一年，工会为大家准备了丰富多彩的活动——</d> At about 00:10.800, <Subject 1> and <Subject 2> glance toward each other, then turn back to the viewer and speak the last line together in unison (S1,S2): <d>[Chinese] 让我们一起重温这段美好时光吧！</d> From about 00:14.000 to the end, both close their mouths, smile, and keep waving gently while the light particles continue to drift.
+
+overall_soundscape:
+A faint airy shimmer accompanies the drifting light particles, with a soft swell as the two hosts fade in. No other physical sounds.
+
+non_diegetic_music:
+A light, upbeat instrumental at about 110 BPM with plucked synth tones, soft hand claps, and a bright marimba-like melody, playing at low volume under the voices from start to finish.

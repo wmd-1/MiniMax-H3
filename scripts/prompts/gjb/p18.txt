@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-10-4.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-10-5.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 1-10-6.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The closing half of the head-office union segment: <Subject 1> runs through the organisation's online and offline activities and lands on a year-round summary while the centered panel cycles through three clean still photographs.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and two small gestures are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:03.700): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:03.700–00:07.300): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:07.300–00:11.000): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video keeps the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera. <Picture 1> fills the centered rounded panel with a slow push-in from 100% to 106%. The panel cross-dissolves to <Picture 2> at 00:03.700 and to <Picture 3> at 00:07.300, with the presenter and layout unchanged. <Subject 1> (S1) speaks in a warm, friendly female voice at an unhurried pace, moving through the list of activities with compact hand beats and lifting her tone toward the closing phrase, <d>[Chinese] 并组织了乡村振兴、观赛观剧、八段锦、书法大赛、电竞大赛、员工心理关爱等线上线下活动，精彩贯穿全年！</d> she arrives on the last phrase with a bright, proud smile and holds it through the final second while the panel continues its slow push-in. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

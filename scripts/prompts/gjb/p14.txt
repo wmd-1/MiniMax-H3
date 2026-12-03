@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-8-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 1-8-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 1-8-3.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The opening of the tech-company exchange segment: <Subject 1> names the date and the visit on camera while the centered panel cycles through <Picture 1>, <Picture 2> and <Picture 3> as clean stills.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and one small gesture are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:02.500): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:02.500–00:05.000): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:05.000–00:07.500): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a composed, professional expression. <Picture 1> fills the centered rounded panel with a slow push-in. The panel cross-dissolves to <Picture 2> at 00:02.500 and to <Picture 3> at 00:05.000, with the presenter and layout unchanged. <Subject 1> (S1) speaks in a warm, friendly female voice at an even, unhurried pace, <d>[Chinese] 11月13号，部门工会组织大家走进华为练秋湖研发中心交流，</d> she opens one palm toward the panel on the phrase about the visit and closes her mouth with a small nod in the final half second. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

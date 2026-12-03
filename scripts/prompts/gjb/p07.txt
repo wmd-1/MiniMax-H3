@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 1-3-4.jpg, an activity poster displayed unaltered inside the centered screen panel.
+
+summary:
+[reference generation] A short statistical tail to the culture-and-tourism segment: <Subject 1> delivers the participation and coverage sentence on camera while <Picture 1> stays clean inside the centered panel, followed by a held smile.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and a nod are added.
+<Picture 1> ([Shot 1] center panel): fully_preserved - displayed as-is, no deformation and no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF. The background is <Picture 1> blurred at 30–40 px, scaled to 110% with a 15% blue overlay; the centered rounded panel holds the sharp <Picture 1> with a soft drop shadow; the presenter stands in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with an engaged expression. <Picture 1> fills the centered rounded panel and pushes in slowly from 100% to 106%. <Subject 1> (S1) speaks in a warm, friendly female voice, keeping a steady unhurried rhythm and landing firmly on each figure, <d>[Chinese] 263名小伙伴参与，覆盖率90.6%！</d> She gives a single small nod as the numbers arrive, closes her mouth and holds a bright, settled smile for the remaining two and a half seconds while the panel continues its slow push-in. The camera is locked off with no movement.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A

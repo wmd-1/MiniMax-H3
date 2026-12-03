@@ -1,0 +1,19 @@
+subject_definitions:
+<Subject 1> is 姣姣, the female presenter shown in 姣姣.jpg; every visible characteristic follows 姣姣.jpg exactly and is neither added to, removed, nor reinterpreted.
+<Subject 2> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+
+summary:
+[reference generation] A silent hand-over between the two halves of the film: <Subject 2> fades in at the lower-right corner while <Subject 1> waves goodbye at the lower-left, a full-frame light sweep wipes across, both fade out, and <Subject 2> reappears alone at the lower-left corner and settles with a wave.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only a wave, a fade-out and blinking are added.
+<Subject 2> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only fade-in, fade-out, a wave and blinking are added.
+
+detailed_description:
+The target video uses a clean corporate motion-graphics look in a light-blue palette with #1E5EFF accents, the same background as the film's opening: a soft blue gradient from pale ice-blue at the edges to deeper blue at the center, with fine light particles drifting slowly and a faint luminous band flowing across the upper third; the middle of the frame stays clear. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 2> fades in at the lower-right corner from the waist up, about one fifth of the frame width, smiling and raising one hand in a light wave, while <Subject 1> stands at the lower-left corner at the same size, also smiling and waving. At 00:01.500 a bright horizontal band of light sweeps across the full frame from left to right, brightening everything it passes and softening the edges into a glow; during the sweep both presenters fade out completely. At 00:02.500 <Subject 2> fades back in alone at the lower-left corner and settles into place, facing the camera with a bright, welcoming smile and one small wave, staying there until the last frame. No one speaks; mouths stay closed and expressions stay natural. The camera is locked off; the only motion is the particle drift, the light sweep and the fades.
+
+overall_soundscape:
+A soft, airy room tone with a gentle whoosh as the light band passes, then the same quiet tone to the end; no voices.
+non_diegetic_music:
+N/A

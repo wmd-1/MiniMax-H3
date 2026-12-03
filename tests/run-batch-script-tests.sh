@@ -5,7 +5,10 @@ set -uo pipefail
 # MiniMax-H3 分镜批量脚本冒烟测试
 # =============================================================================
 #
-# 被测对象：scripts/ref2va-hmd-a/b/c/d-sglang.sh（《惠民贷风波》四服务 3/3/5/4）/
+# 被测对象：scripts/gjb3/ref2va-a/b/c-sglang.sh（《工会活动回顾》去字幕 12-03 版，只改提示词正文）/
+#           scripts/gjb2/ref2va-a/b/c-sglang.sh（《工会活动回顾》去字幕版 27 段，8/8/11）/
+#           scripts/gjb/ref2va-a/b/c-sglang.sh（《工会活动回顾》32 段，脚本子目录、MODEL/STEPS 不默认）/
+#           scripts/ref2va-hmd-a/b/c/d-sglang.sh（《惠民贷风波》四服务 3/3/5/4）/
 #           scripts/ref2va-xyk-a/b-sglang.sh（信用卡逾期还款纠纷化解 A/B）/
 #           scripts/ref2va-yinhang-a/b/c/d-sglang.sh（银行卡限额与管控，四服务并行）/
 #           scripts/ref2va-fengkong2-a/b/c-sglang.sh（定稿版风控，三段区间并行三服务）/
@@ -657,6 +660,181 @@ for i in $(seq 1 15); do
   [ "$n" = "$mx" ] && [ "$n" = "$tcnt" ] || { bad=$((bad+1)); echo "      ✗ 段$i defs=$n 最大=$mx 表=$tcnt"; }
 done
 if [ "$bad" -eq 0 ]; then ok "T28 15 段提示词编号连续且与脚本表图数一致"; else bad "T28 有 ${bad} 段不一致"; fi
+
+# ================================= T29 =================================
+CASE="T29 《工会活动回顾》：子目录脚本、三服务 11/9/12、合计 297.5s、Pika-H3-Flex/STEPS=6"
+echo "── ${CASE}"
+reset_posts; : > "$POSTS_B"; : > "$POSTS_C"
+run_script gjb/ref2va-a-sglang.sh t29a OUTPUT_PREFIX="${WORK}/gjb_"
+assert_eq "0" "$(rc_of t29a)" "T29 A 退出码"
+assert_eq "11" "$(wc -l < "$POSTS" | tr -d ' ')" "T29 A P01-P11 请求数"
+assert_eq "Pika-Labs/Pika-H3-Flex" "$(jq -r '.model' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T29 MODEL 默认值"
+assert_eq "6" "$(jq -r '.num_inference_steps' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T29 STEPS 默认值"
+assert_eq "ref2va" "$(jq -r '.task' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T29 task 不变"
+assert_eq "8 10 10 11.5 11.5 12.5 6 8 8 7 9.5" "$(jq -r '.target.duration_seconds' "$POSTS" | tr '\n' ' ' | sed 's/ $//')" "T29 A 逐段时长（含小数）"
+assert_eq "11" "$(sed -n 4p "$POSTS" | jq -r '.seconds')" "T29 小数段 seconds 向下取整（11.5->11）"
+assert_eq "11.5" "$(sed -n 4p "$POSTS" | jq -r '.target.duration_seconds')" "T29 小数段 duration_seconds 保留小数"
+assert_eq "2 2 2 2 3 4 2 4 4 4 4" "$(jq -r '.conditions|length' "$POSTS" | tr '\n' ' ' | sed 's/ $//')" "T29 A 各段参考图张数"
+assert_eq "jiaojiao.jpg,xiaolu.png" "$(imgs_of 1)" "T29 P01 双人（中文名已换 ASCII）"
+assert_eq "jiaojiao.jpg,1-3-1.jpg,1-3-2.jpg,1-3-3.jpg" "$(imgs_of 6)" "T29 P06 人物在前+3 张照片"
+for i in 01 02 03 04 05 06 07 08 09 10 11; do assert_file "${WORK}/gjb_p${i}.mp4" "T29 A 产出"; done
+
+run_script gjb/ref2va-b-sglang.sh t29b OUTPUT_PREFIX="${WORK}/gjb_" PORT="${PORT_B}"
+assert_eq "0" "$(rc_of t29b)" "T29 B 退出码"
+assert_eq "9" "$(wc -l < "$POSTS_B" | tr -d ' ')" "T29 B P12-P20 请求数（第二服务）"
+assert_eq "11 13.5 7.5 11.5 11.5 10.5 11 6 9" "$(jq -r '.target.duration_seconds' "$POSTS_B" | tr '\n' ' ' | sed 's/ $//')" "T29 B 逐段时长"
+assert_eq "5 5 4 4 7 4 4 2 4" "$(jq -r '.conditions|length' "$POSTS_B" | tr '\n' ' ' | sed 's/ $//')" "T29 B 各段参考图张数"
+assert_eq "jiaojiao.jpg,1-9-1.jpg,1-9-2.jpg,1-9-3.jpg,1-9-4.jpg,1-9-5.jpg,1-9-6.jpg" "$(sed -n 5p "$POSTS_B" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T29 P16 人物+6 张照片全序"
+assert_eq "jiaojiao.jpg,xiaolu.png" "$(sed -n 8p "$POSTS_B" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T29 P19 转场段无照片"
+for i in 12 13 14 15 16 17 18 19 20; do assert_file "${WORK}/gjb_p${i}.mp4" "T29 B 产出"; done
+
+run_script gjb/ref2va-c-sglang.sh t29c OUTPUT_PREFIX="${WORK}/gjb_" PORT="${PORT_C}"
+assert_eq "0" "$(rc_of t29c)" "T29 C 退出码"
+assert_eq "12" "$(wc -l < "$POSTS_C" | tr -d ' ')" "T29 C P21-P32 请求数（第三服务）"
+assert_eq "7.5 8.5 7 9 7.5 9 9.5 7.5 11 12.5 7 8" "$(jq -r '.target.duration_seconds' "$POSTS_C" | tr '\n' ' ' | sed 's/ $//')" "T29 C 逐段时长"
+assert_eq "4 5 3 6 5 4 6 5 7 3 8 2" "$(jq -r '.conditions|length' "$POSTS_C" | tr '\n' ' ' | sed 's/ $//')" "T29 C 各段参考图张数"
+assert_eq "xiaolu.png" "$(sed -n 1p "$POSTS_C" | jq -r '.conditions[0].uri|split("/")|last')" "T29 P21 下篇以小鹿开头"
+assert_eq "xiaolu.png,2-9-1.jpg,2-9-2.jpg,2-9-3.jpg,2-9-4.jpg,2-9-5.jpg,2-9-6.jpg" "$(sed -n 9p "$POSTS_C" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T29 P29 六张照片"
+assert_eq "jiaojiao.jpg,xiaolu.png,main-visual.jpg" "$(sed -n 10p "$POSTS_C" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T29 P30 主视觉作 Picture1 排第三"
+assert_eq "chen-zong.jpg,song-zong.jpg,li-zong.jpg,du-zong.jpg,liu-zong.jpg,wang-zong.jpg" "$(sed -n 11p "$POSTS_C" | jq -r '[.conditions[].uri|split("/")|last][2:]|join(",")')" "T29 P31 6 位领导顺序"
+assert_eq "8" "$(sed -n 11p "$POSTS_C" | jq -r '.conditions|length')" "T29 P31 八张参考图（全段最多）"
+for i in 21 22 23 24 25 26 27 28 29 30 31 32; do assert_file "${WORK}/gjb_p${i}.mp4" "T29 C 产出"; done
+
+assert_eq "32" "$(( $(wc -l < "$POSTS") + $(wc -l < "$POSTS_B") + $(wc -l < "$POSTS_C") ))" "T29 三服务合计请求数"
+assert_eq "297.5" "$(jq -r '.target.duration_seconds' "$POSTS" "$POSTS_B" "$POSTS_C" | awk '{s+=$1} END{printf "%g", s}')" "T29 全片总时长"
+assert_eq "32" "$(ls -1 "${WORK}"/gjb_p*.mp4 2>/dev/null | wc -l | tr -d ' ')" "T29 p01..p32 产出齐全无覆盖"
+ga=$(grep -A33 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb/ref2va-a-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')
+for x in b c; do
+  assert_eq "$ga" "$(grep -A33 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb/ref2va-$x-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')" "T29 a/$x 映射表逐字一致"
+done
+for x in a b c; do
+  sc="${ROOT_DIR}/scripts/gjb/ref2va-$x-sglang.sh"
+  assert_eq 'MODEL="${MODEL:-Pika-Labs/Pika-H3-Flex}"' "$(grep -oE '^MODEL="\$\{MODEL:-[^}]+\}"' "$sc")" "T29 $x MODEL 默认值"
+  assert_eq 'STEPS="${STEPS:-6}"' "$(grep -oE '^STEPS="\$\{STEPS:-[^}]+\}"' "$sc")" "T29 $x STEPS 默认值"
+  assert_eq 'IMAGE_PREFIX="${IMAGE_PREFIX-http://53.192.28.254:8210/images/gjb/}"' "$(grep -oE '^IMAGE_PREFIX="\$\{IMAGE_PREFIX-[^}]+\}"' "$sc")" "T29 $x 默认 IMAGE_PREFIX 为 gjb/ 子目录"
+done
+# 提示词自身：人物数 + 照片数 == 表里该段图数，且 <Picture> 最大号 == 照片数
+bad=0
+for i in $(seq 1 32); do
+  p="${ROOT_DIR}/scripts/prompts/gjb/p$(printf '%02d' "$i").txt"
+  ns=$(grep -c '^<Subject [0-9][0-9]*> is' "$p")
+  mp=$(grep -o '<Picture [0-9][0-9]*>' "$p" | grep -o '[0-9][0-9]*' | sort -n | tail -1); mp=${mp:-0}
+  tbl=$(grep -oE "^  \[$i\]=\"[^\"]*\"" "${ROOT_DIR}/scripts/gjb/ref2va-a-sglang.sh" | sed -E 's/^  \[[0-9]+\]="//; s/"$//')
+  tcnt=$(echo $tbl | wc -w | tr -d ' ')
+  [ $((ns + mp)) -eq "$tcnt" ] || { bad=$((bad+1)); echo "      ✗ P$(printf '%02d' "$i") 人物=$ns 照片=$mp 表=$tcnt"; }
+done
+if [ "$bad" -eq 0 ]; then ok "T29 32 段人物+照片数与脚本表图数完全相符"; else bad "T29 有 ${bad} 段图数不符"; fi
+
+# ================================= T30 =================================
+CASE="T30 《工会活动回顾》去字幕版：gjb2 子目录、三服务 8/8/11、合计 291s、Picture 统一编号"
+echo "── ${CASE}"
+reset_posts; : > "$POSTS_B"; : > "$POSTS_C"
+run_script gjb2/ref2va-a-sglang.sh t30a OUTPUT_PREFIX="${WORK}/gjb2_"
+assert_eq "0" "$(rc_of t30a)" "T30 A 退出码"
+assert_eq "8" "$(wc -l < "$POSTS" | tr -d ' ')" "T30 A Seg01-08 请求数"
+assert_eq "Pika-Labs/Pika-H3-Flex" "$(jq -r '.model' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T30 MODEL"
+assert_eq "6" "$(jq -r '.num_inference_steps' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T30 STEPS"
+assert_eq "15 9 11 12 15 15 15 12" "$(jq -r '.target.duration_seconds' "$POSTS" | tr '\n' ' ' | sed 's/ $//')" "T30 A 逐段时长"
+assert_eq "2 2 2 3 5 7 7 5" "$(jq -r '.conditions|length' "$POSTS" | tr '\n' ' ' | sed 's/ $//')" "T30 A 各段参考图数（区间已展开）"
+assert_eq "jiaojiao.jpg,1-4-1.jpg,1-4-2.jpg,1-4-3.jpg,1-4-4.jpg,1-4-5.jpg,1-4-6.jpg" "$(imgs_of 6)" "T30 Seg06 六张照片全展开"
+for i in 01 02 03 04 05 06 07 08; do assert_file "${WORK}/gjb2_seg${i}.mp4" "T30 A 产出"; done
+
+run_script gjb2/ref2va-b-sglang.sh t30b OUTPUT_PREFIX="${WORK}/gjb2_" PORT="${PORT_B}"
+assert_eq "0" "$(rc_of t30b)" "T30 B 退出码"
+assert_eq "8" "$(wc -l < "$POSTS_B" | tr -d ' ')" "T30 B Seg09-16 请求数（第二服务）"
+assert_eq "14 8 12 12 11 11 5 15" "$(jq -r '.target.duration_seconds' "$POSTS_B" | tr '\n' ' ' | sed 's/ $//')" "T30 B 逐段时长"
+assert_eq "5 4 4 7 4 4 2 7" "$(jq -r '.conditions|length' "$POSTS_B" | tr '\n' ' ' | sed 's/ $//')" "T30 B 各段参考图数"
+assert_eq "jiaojiao.jpg,xiaolu.png" "$(sed -n 7p "$POSTS_B" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T30 Seg15 交棒段无照片"
+assert_eq "xiaolu.png,2-1-1.jpg,2-1-2.jpg,2-1-3.jpg,2-1-4.jpg,2-1-5.jpg,2-1-6.jpg" "$(sed -n 8p "$POSTS_B" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T30 Seg16 下篇以小鹿开头+6 张照"
+for i in 09 10 11 12 13 14 15 16; do assert_file "${WORK}/gjb2_seg${i}.mp4" "T30 B 产出"; done
+
+run_script gjb2/ref2va-c-sglang.sh t30c OUTPUT_PREFIX="${WORK}/gjb2_" PORT="${PORT_C}"
+assert_eq "0" "$(rc_of t30c)" "T30 C 退出码"
+assert_eq "11" "$(wc -l < "$POSTS_C" | tr -d ' ')" "T30 C Seg17-27 请求数（第三服务）"
+assert_eq "9 7 9 8 9 10 8 10 13 8 8" "$(jq -r '.target.duration_seconds' "$POSTS_C" | tr '\n' ' ' | sed 's/ $//')" "T30 C 逐段时长"
+assert_eq "5 3 6 5 4 6 5 7 3 8 2" "$(jq -r '.conditions|length' "$POSTS_C" | tr '\n' ' ' | sed 's/ $//')" "T30 C 各段参考图数"
+assert_eq "jiaojiao.jpg,xiaolu.png,main-visual.jpg" "$(sed -n 9p "$POSTS_C" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T30 Seg25 主视觉排第三"
+assert_eq "wang-zong.jpg" "$(sed -n 10p "$POSTS_C" | jq -r '.conditions[7].uri|split("/")|last')" "T30 Seg26 第八张=王总"
+for i in 17 18 19 20 21 22 23 24 25 26 27; do assert_file "${WORK}/gjb2_seg${i}.mp4" "T30 C 产出"; done
+
+assert_eq "27" "$(( $(wc -l < "$POSTS") + $(wc -l < "$POSTS_B") + $(wc -l < "$POSTS_C") ))" "T30 三服务合计请求数"
+assert_eq "291" "$(jq -r '.target.duration_seconds' "$POSTS" "$POSTS_B" "$POSTS_C" | awk '{s+=$1} END{printf "%g", s}')" "T30 全片总时长"
+assert_eq "124" "$(jq -r '.conditions|length' "$POSTS" "$POSTS_B" "$POSTS_C" | awk '{s+=$1} END{print s}')" "T30 累计上传张数==27 段表相加"
+assert_eq "27" "$(ls -1 "${WORK}"/gjb2_seg*.mp4 2>/dev/null | wc -l | tr -d ' ')" "T30 seg01..27 产出齐全无覆盖"
+g2a=$(grep -A28 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb2/ref2va-a-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')
+for x in b c; do
+  assert_eq "$g2a" "$(grep -A28 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb2/ref2va-$x-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')" "T30 a/$x 映射表逐字一致"
+done
+for x in a b c; do
+  sc="${ROOT_DIR}/scripts/gjb2/ref2va-$x-sglang.sh"
+  assert_eq 'IMAGE_PREFIX="${IMAGE_PREFIX-http://53.192.28.254:8210/images/gjb/}"' "$(grep -oE '^IMAGE_PREFIX="\$\{IMAGE_PREFIX-[^}]+\}"' "$sc")" "T30 $x 默认前缀复用 gjb/ 目录"
+done
+# 提示词里 Picture 最大号 == 表里该段图数（本版角色图与照片统一编号）
+bad2=0
+for i in $(seq 1 27); do
+  p="${ROOT_DIR}/scripts/prompts/gjb2/seg$(printf '%02d' "$i").txt"
+  pmx=$(grep -oE '<Picture [0-9][0-9]*>' "$p" | grep -oE '[0-9][0-9]*' | sort -n | tail -1); pmx=${pmx:-0}
+  tbl=$(grep -oE "^  \[$i\]=\"[^\"]*\"" "${ROOT_DIR}/scripts/gjb2/ref2va-a-sglang.sh" | sed -E 's/^  \[[0-9]+\]="//; s/"$//')
+  tcnt=$(echo $tbl | wc -w | tr -d ' ')
+  [ "$pmx" = "$tcnt" ] || { bad2=$((bad2+1)); echo "      ✗ Seg$(printf '%02d' "$i") Picture最大=$pmx 表=$tcnt"; }
+done
+if [ "$bad2" -eq 0 ]; then ok "T30 27 段 Picture 最大号与脚本表图数一致"; else bad "T30 有 ${bad2} 段不符"; fi
+
+# ================================= T31 =================================
+CASE="T31 《工会活动回顾》12-03 版：gjb3 子目录、三服务 8/8/11、映射表与 gjb2 一致"
+echo "── ${CASE}"
+reset_posts; : > "$POSTS_B"; : > "$POSTS_C"
+run_script gjb3/ref2va-a-sglang.sh t31a OUTPUT_PREFIX="${WORK}/gjb3_"
+assert_eq "0" "$(rc_of t31a)" "T31 A 退出码"
+assert_eq "8" "$(wc -l < "$POSTS" | tr -d ' ')" "T31 A Seg01-08 请求数"
+assert_eq "Pika-Labs/Pika-H3-Flex" "$(jq -r '.model' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T31 MODEL"
+assert_eq "6" "$(jq -r '.num_inference_steps' "$POSTS" | sort -u | tr '\n' ' ' | sed 's/ $//')" "T31 STEPS"
+assert_eq "15 9 11 12 15 15 15 12" "$(jq -r '.target.duration_seconds' "$POSTS" | tr '\n' ' ' | sed 's/ $//')" "T31 A 逐段时长"
+assert_eq "2 2 2 3 5 7 7 5" "$(jq -r '.conditions|length' "$POSTS" | tr '\n' ' ' | sed 's/ $//')" "T31 A 各段参考图数"
+for i in 01 02 03 04 05 06 07 08; do assert_file "${WORK}/gjb3_seg${i}.mp4" "T31 A 产出"; done
+
+run_script gjb3/ref2va-b-sglang.sh t31b OUTPUT_PREFIX="${WORK}/gjb3_" PORT="${PORT_B}"
+assert_eq "0" "$(rc_of t31b)" "T31 B 退出码"
+assert_eq "8" "$(wc -l < "$POSTS_B" | tr -d ' ')" "T31 B Seg09-16 请求数（第二服务）"
+assert_eq "14 8 12 12 11 11 5 15" "$(jq -r '.target.duration_seconds' "$POSTS_B" | tr '\n' ' ' | sed 's/ $//')" "T31 B 逐段时长"
+assert_eq "5 4 4 7 4 4 2 7" "$(jq -r '.conditions|length' "$POSTS_B" | tr '\n' ' ' | sed 's/ $//')" "T31 B 各段参考图数"
+for i in 09 10 11 12 13 14 15 16; do assert_file "${WORK}/gjb3_seg${i}.mp4" "T31 B 产出"; done
+
+run_script gjb3/ref2va-c-sglang.sh t31c OUTPUT_PREFIX="${WORK}/gjb3_" PORT="${PORT_C}"
+assert_eq "0" "$(rc_of t31c)" "T31 C 退出码"
+assert_eq "11" "$(wc -l < "$POSTS_C" | tr -d ' ')" "T31 C Seg17-27 请求数（第三服务）"
+assert_eq "9 7 9 8 9 10 8 10 13 8 8" "$(jq -r '.target.duration_seconds' "$POSTS_C" | tr '\n' ' ' | sed 's/ $//')" "T31 C 逐段时长"
+assert_eq "5 3 6 5 4 6 5 7 3 8 2" "$(jq -r '.conditions|length' "$POSTS_C" | tr '\n' ' ' | sed 's/ $//')" "T31 C 各段参考图数"
+assert_eq "jiaojiao.jpg,xiaolu.png,main-visual.jpg" "$(sed -n 9p "$POSTS_C" | jq -r '[.conditions[].uri|split("/")|last]|join(",")')" "T31 Seg25 主视觉排第三"
+for i in 17 18 19 20 21 22 23 24 25 26 27; do assert_file "${WORK}/gjb3_seg${i}.mp4" "T31 C 产出"; done
+
+assert_eq "27" "$(( $(wc -l < "$POSTS") + $(wc -l < "$POSTS_B") + $(wc -l < "$POSTS_C") ))" "T31 三服务合计请求数"
+assert_eq "291" "$(jq -r '.target.duration_seconds' "$POSTS" "$POSTS_B" "$POSTS_C" | awk '{s+=$1} END{printf "%g", s}')" "T31 全片总时长"
+assert_eq "124" "$(jq -r '.conditions|length' "$POSTS" "$POSTS_B" "$POSTS_C" | awk '{s+=$1} END{print s}')" "T31 累计上传张数"
+assert_eq "27" "$(ls -1 "${WORK}"/gjb3_seg*.mp4 2>/dev/null | wc -l | tr -d ' ')" "T31 seg01..27 产出齐全无覆盖"
+g3a=$(grep -A28 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb3/ref2va-a-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')
+for x in b c; do
+  assert_eq "$g3a" "$(grep -A28 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb3/ref2va-$x-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')" "T31 a/$x 映射表逐字一致"
+done
+# 回归护栏：12-03 版只改提示词正文，映射表应与 gjb2 逐字相同
+assert_eq "$g3a" "$(grep -A28 '^declare -A SEG_IMG_BY_IDX' "${ROOT_DIR}/scripts/gjb2/ref2va-a-sglang.sh" | sed -nE 's/^  \[[0-9]+\]=.*/&/p')" "T31 gjb3 与 gjb2 映射表一致（本版只改正文）"
+for x in a b c; do
+  sc="${ROOT_DIR}/scripts/gjb3/ref2va-$x-sglang.sh"
+  assert_eq 'OUTPUT_PREFIX="${OUTPUT_PREFIX:-gjb3_}"' "$(grep -oE '^OUTPUT_PREFIX="\$\{OUTPUT_PREFIX:-[^}]+\}"' "$sc")" "T31 $x 输出前缀 gjb3_（不覆盖 gjb2 产物）"
+  assert_eq 'IMAGE_PREFIX="${IMAGE_PREFIX-http://53.192.28.254:8210/images/gjb/}"' "$(grep -oE '^IMAGE_PREFIX="\$\{IMAGE_PREFIX-[^}]+\}"' "$sc")" "T31 $x 默认前缀复用 gjb/"
+done
+# 提示词侧：Picture 最大号 == 表内图数，且台词标签含 (S1,S2) 形式
+bad3=0
+for i in $(seq 1 27); do
+  p="${ROOT_DIR}/scripts/prompts/gjb3/seg$(printf '%02d' "$i").txt"
+  pmx=$(grep -oE '<Picture [0-9][0-9]*>' "$p" | grep -oE '[0-9][0-9]*' | sort -n | tail -1); pmx=${pmx:-0}
+  tcnt=$(grep -oE "^  \[$i\]=\"[^\"]*\"" "${ROOT_DIR}/scripts/gjb3/ref2va-a-sglang.sh" | sed -E 's/^  \[[0-9]+\]="//; s/"$//' | wc -w | tr -d ' ')
+  nd=$(grep -o '<d>' "$p" | wc -l | tr -d ' ')
+  nsl=$(grep -oE '\(S[0-9]+(,S?[0-9]+)?\)' "$p" | wc -l | tr -d ' ')
+  [ "$pmx" = "$tcnt" ] && [ "$nd" -le "$nsl" ] || { bad3=$((bad3+1)); echo "      ✗ Seg$(printf '%02d' "$i") Picture=$pmx 表=$tcnt <d>/标签=$nd/$nsl"; }
+done
+if [ "$bad3" -eq 0 ]; then ok "T31 27 段 Picture 数与图数一致且台词均有 (Sx)"; else bad "T31 有 ${bad3} 段不符"; fi
+assert_eq "1" "$(grep -l '(S1,S2)' "${ROOT_DIR}"/scripts/prompts/gjb3/*.txt | wc -l | tr -d ' ')" "T31 齐声句仅剩 1 段（gjb2 为 2 段）"
 
 # ------------------------------- 汇总 -------------------------------
 echo "======================================================"

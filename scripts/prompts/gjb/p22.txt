@@ -1,0 +1,25 @@
+subject_definitions:
+<Subject 1> is 小鹿, the female presenter shown in 小鹿.png; every visible characteristic follows 小鹿.png exactly and is neither added to, removed, nor reinterpreted.
+<Picture 1> is 2-2-1.jpg, an activity photograph displayed unaltered inside the centered screen panel.
+<Picture 2> is 2-2-2.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 3> is 2-2-3.jpg, an activity photograph shown unaltered in the same panel.
+<Picture 4> is 2-2-4.jpg, an activity photograph shown unaltered in the same panel.
+
+summary:
+[reference generation] The Women's Day segment: <Subject 1> describes the care activities on camera while the centered panel cycles through four clean still photographs with soft dissolves.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - identity and framing match the reference image; only speech motion and one warm gesture are added.
+<Picture 1> ([Shot 1] center panel, 00:00–00:02.100): fully_preserved - displayed as-is.
+<Picture 2> ([Shot 1] center panel, 00:02.100–00:04.300): fully_preserved - displayed as-is.
+<Picture 3> ([Shot 1] center panel, 00:04.300–00:06.400): fully_preserved - displayed as-is.
+<Picture 4> ([Shot 1] center panel, 00:06.400–00:08.500): fully_preserved - displayed as-is, no deformation, no added elements.
+
+detailed_description:
+The target video uses the clean corporate recap layout in a light-blue palette with #1E5EFF accents on #E8F1FF and a soft, warm tone. The background is the current photo blurred at 30–40 px, scaled to 110% and overlaid with 15% blue; the centered rounded panel holds the sharp photo with a soft drop shadow; the presenter stands alone in the lower-left corner. No text, subtitles, captions, watermarks, logos or numbers appear anywhere in the frame.
+[Shot 1] <Subject 1> stands in the lower-left corner from the waist up at about one fifth of the frame width, facing the camera with a warm, gentle expression. <Picture 1> fills the centered rounded panel with a slow push-in. The panel cross-dissolves to <Picture 2> at 00:02.100, to <Picture 3> at 00:04.300 and to <Picture 4> at 00:06.400, with the presenter and layout unchanged. <Subject 1> (S1) speaks in a bright, lively young female voice, softened into a warmer register, <d>[Chinese] 3月8日女生节，工会为女小伙伴们送上暖心关爱，让美丽与快乐一路相伴！</d> she presses one hand lightly toward her chest on the care phrase and finishes with a bright, affectionate smile held through the last second. The camera is locked off.
+
+overall_soundscape:
+Quiet indoor room tone throughout, no other sound events.
+non_diegetic_music:
+N/A
