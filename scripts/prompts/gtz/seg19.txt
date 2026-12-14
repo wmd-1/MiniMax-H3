@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, precise documentary style, a close-up of a trading-system interface shows a completed transaction record with a time stamp and a green upward data curve reflected in the glass; the camera pushes in with small amplitude at slow speed toward the confirmed status field. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 最后，通过跨条线协同，输出综合金融服务包。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "最后，通过跨条线协同，输出综合金融服务包。" verbatim.
+
+overall_soundscape: Quiet keyboard clicks, a soft monitor hum, and low office ambience.
+
+non_diegetic_music: Warm sustained strings with a moderate rhythmic pulse and one clear piano note.

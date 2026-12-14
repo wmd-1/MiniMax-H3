@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, warm documentary style, a medium shot shows a senior manager gesturing toward a flipchart covered with a three-tier visit plan while peers around the table write down the points; the camera pushes in with small amplitude at slow speed toward the flipchart as the manager taps the top tier. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 分管行长层面争取战略共识，破冰及季度回访，重大节点专项拜访；</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "分管行长层面争取战略共识，破冰及季度回访，重大节点专项拜访；" verbatim.
+
+overall_soundscape: Steady low discussion murmur, repeated pen scratches, and soft page turns.
+
+non_diegetic_music: Sustained strings with a moderate pulse and sparse piano accents, building slightly.

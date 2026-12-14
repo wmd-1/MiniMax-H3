@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, a wide backlit shot shows the same team walking together along a glass-walled corridor, warm sunlight streaming across the polished floor ahead of them; the camera tracks them with small amplitude at slow speed, keeping their backs and the long corridor light in balance. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 一是双向信贷合作，配套同业流动性贷款、授信额度，优化农商行资产负债；</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "一是双向信贷合作，配套同业流动性贷款、授信额度，优化农商行资产负债；" verbatim.
+
+overall_soundscape: Soft footsteps on polished floor, gentle air conditioning, and low city traffic beyond the glass.
+
+non_diegetic_music: Sustained low strings at a slow tempo with sparse piano tones, holding a calm dynamic.

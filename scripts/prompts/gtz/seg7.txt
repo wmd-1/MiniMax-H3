@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, formal documentary style, a medium shot frames a senior bank leader at the head of the table speaking with colleagues who record his points in notebooks; the camera arcs with small amplitude at slow speed around the table, bringing more attentive faces into view. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 落实行领导对接机构决策层，专项人员常态化跟进，</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "落实行领导对接机构决策层，专项人员常态化跟进，" verbatim.
+
+overall_soundscape: Low indistinct discussion murmur, paper turning, and scattered keyboard taps in a quiet room.
+
+non_diegetic_music: Low strings and sparse piano notes at a moderate tempo, holding an even dynamic.

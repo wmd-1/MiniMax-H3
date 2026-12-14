@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, warm documentary style, a medium-wide shot shows a small team seated in a circle of chairs in a bright meeting room, one young employee standing and sharing a marketing case from a printed sheet while colleagues listen and take notes; the camera arcs with small amplitude at slow speed around part of the circle. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 另外，关键人分层走访，打通决策链路。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "另外，关键人分层走访，打通决策链路。" verbatim.
+
+overall_soundscape: Warm room ambience with chair shifts, page turns, and low attentive murmurs from the group.
+
+non_diegetic_music: Light strings with a gentle moderate rhythm and sparse piano notes.

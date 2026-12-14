@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, precise documentary style, a medium shot of a second monitor shows a live bond-market yield curve beside a draft client presentation, an analyst adjusting one figure with the mouse and checking the result; the camera trucks right with small amplitude at slow speed from the yield curve to the edited slide. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 按周更新拜访、开户、交易进度，及时调整营销策略。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "按周更新拜访、开户、交易进度，及时调整营销策略。" verbatim.
+
+overall_soundscape: Mouse clicks, steady keyboard taps, and quiet ventilation hum in a focused office.
+
+non_diegetic_music: Sustained strings and a restrained moderate pulse, even in volume throughout.

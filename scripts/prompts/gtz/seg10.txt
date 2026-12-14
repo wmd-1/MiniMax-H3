@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, documentary style, a medium shot inside a corporate client's meeting room shows a bank officer in a dark suit laying a printed proposal across the table while two client representatives lean in to read it; the camera pushes in with small amplitude at slow speed and then tilts down slightly to the documents as one representative traces a figure with his finger. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 根据9家农商行资产梯队、经营特征制定差异化营销策略，明确开户计划与责任分工。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "根据9家农商行资产梯队、经营特征制定差异化营销策略，明确开户计划与责任分工。" verbatim.
+
+overall_soundscape: Paper shuffling and a pen cap clicking over quiet indoor ambience, with a faint hallway tone beyond the door.
+
+non_diegetic_music: Sustained low strings and a light steady rhythm at a moderate tempo, with sparse piano touches.

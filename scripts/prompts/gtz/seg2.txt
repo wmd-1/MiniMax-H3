@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, a wide shot frames the upper floors of the same bank headquarters, long rows of glass panels tracking soft daylight; the camera trucks right with small amplitude at slow speed along the facade while reflections of the financial skyline slide slowly across the glass. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 省行负责政策、产品、市场研判专业支撑；分行统筹规划、资源调配、高层拜访、进度督导；</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "省行负责政策、产品、市场研判专业支撑；分行统筹规划、资源调配、高层拜访、进度督导；" verbatim.
+
+overall_soundscape: A thin wind moves along the glass facade over a steady distant city hum, with a faint ventilation tone from inside the building.
+
+non_diegetic_music: Sustained low strings with a measured piano figure, steady and restrained at a moderate tempo.

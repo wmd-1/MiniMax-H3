@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, precise documentary style, a medium close-up shows a staff member highlighting a single row in the ledger and typing a short note beside it, the mouse cursor resting on a blank follow-up field; the camera tilts down with small amplitude at slow speed from the face to the keyboard. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 设定跟进节点；空白机构逐户摸排攻坚。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "设定跟进节点；空白机构逐户摸排攻坚。" verbatim.
+
+overall_soundscape: Keyboard taps and soft mouse clicks with a faint distant phone ring that stays in the background.
+
+non_diegetic_music: Sustained low strings at a moderate tempo with a single piano tone at the close.

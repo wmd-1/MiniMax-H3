@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, precise documentary style, a medium shot shows a team member filing stamped ledger documents into a folder beside a colleague reviewing a bound service proposal; the camera trucks left with small amplitude at slow speed from the stamped pages to the colleague's annotated draft. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 打破单一产品推销，将柜台债嵌入授信、结算等综合服务，</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "打破单一产品推销，将柜台债嵌入授信、结算等综合服务，" verbatim.
+
+overall_soundscape: Paper stacking, a binder clip snapping shut, and a steady keyboard rhythm in the background.
+
+non_diegetic_music: Sustained low strings with an even moderate tempo and light piano accents.

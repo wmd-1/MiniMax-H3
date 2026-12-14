@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, a medium-wide shot at the tower's ground-level entrance shows automatic glass doors reflecting the city, blurred staff moving through the lobby behind them; the camera pushes in with small amplitude at slow speed toward the entrance, the interior widening beyond the frame. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 执行专人负责客户摸排、方案定制、开户及交易全流程落地。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "执行专人负责客户摸排、方案定制、开户及交易全流程落地。" verbatim.
+
+overall_soundscape: Faint street traffic and a soft glass-door chime, with a low indistinct office murmur from the lobby.
+
+non_diegetic_music: Low sustained strings with sparse piano notes at a slow tempo, holding a steady level.

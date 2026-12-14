@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, an extreme wide shot holds the bank tower and the financial skyline in warm light; the camera pulls out with small amplitude at slow speed as a slow cloud shadow passes across the facade and the frame opens into the wider city. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 通过周例会、月度复盘形成闭环管理。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "通过周例会、月度复盘形成闭环管理。" verbatim.
+
+overall_soundscape: Open-air breeze and low distant traffic, thinning slightly as the shot widens.
+
+non_diegetic_music: Sustained strings and widely spaced piano notes at a slow tempo, easing toward a brief pause.

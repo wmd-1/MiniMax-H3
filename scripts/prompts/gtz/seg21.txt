@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, precise documentary style, a medium shot of a monitor displays the Chinese text "融资+结算+投资理财" above a three-part service-package diagram, an employee beside it nodding while checking the completed record; the camera pushes in with small amplitude at slow speed toward the diagram. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 提供"融资+结算+投资理财"一体化方案，提升客户粘性。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "提供"融资+结算+投资理财"一体化方案，提升客户粘性。" verbatim.
+
+overall_soundscape: Soft mouse clicks, low office hum, and a brief quiet exhale from the employee.
+
+non_diegetic_music: Warm strings at a moderate tempo with a short bright piano figure at the end.

@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, an extreme wide shot shows the city financial skyline in warm haze while the team stands together at a high window looking out; the camera pans right with small amplitude at slow speed, carrying the group past the window mullions and into the open skyline. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 二是输出跨境结算、汇率避险等国际业务能力，补齐县域机构业务短板；</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "二是输出跨境结算、汇率避险等国际业务能力，补齐县域机构业务短板；" verbatim.
+
+overall_soundscape: Faint wind against the window glass, low distant traffic, and a quiet interior room tone.
+
+non_diegetic_music: Slow strings with widely spaced piano notes, gradually softening.

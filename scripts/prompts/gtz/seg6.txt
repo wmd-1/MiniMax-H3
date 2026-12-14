@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, formal documentary style, a medium-wide shot from the side of the conference table shows three department heads leaning toward a projected chart, one pointing at a highlighted county-market column while the others follow the line; the camera pans left with small amplitude at slow speed to keep the pointing hand and the screen in the same frame. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 分行公司部牵头，推动营销重心下沉县域。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "分行公司部牵头，推动营销重心下沉县域。" verbatim.
+
+overall_soundscape: Muted chair shifts, pen taps on paper, and a steady projector fan hum beneath low room tone.
+
+non_diegetic_music: Sustained low strings with a light rhythmic pulse at a moderate tempo.

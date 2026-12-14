@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, formal documentary style, a wide shot frames a large meeting room with a long conference table and rows of seated managers in dark suits, a projection screen behind them showing bond-market curves and peer-bank data; the camera pushes in with small amplitude at slow speed toward the head of the table as several participants take notes. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 在具体做法上，丽水分行采用三级联动下沉县域市场。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "在具体做法上，丽水分行采用三级联动下沉县域市场。" verbatim.
+
+overall_soundscape: Low room ambience under a steady projector fan hum, with soft paper rustling and quiet pen scratches.
+
+non_diegetic_music: A restrained orchestral pulse at a moderate tempo with sustained low strings and sparse piano accents.

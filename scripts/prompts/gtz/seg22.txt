@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, a wide shot shows the bank headquarters in golden afternoon light with a group of employees standing side by side on the entrance steps in the foreground, seen from behind; the camera pulls out with small amplitude at slow speed, the tower and the group settling into the same frame. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 以柜台债为切入点，构建"以债带贷、以债促国际业务"综合生态。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "以柜台债为切入点，构建"以债带贷、以债促国际业务"综合生态。" verbatim.
+
+overall_soundscape: Open-air breeze, distant city hum, and faint traffic at the edge of the frame.
+
+non_diegetic_music: Slow sustained strings with widely spaced piano notes, gently expanding in volume.

@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, an extremely wide establishing shot frames a modern bank headquarters tower in soft early-morning light, its glass-curtain wall reflecting a sweeping city financial skyline; the camera pushes in with small amplitude at slow speed while tiny figures cross the distant lobby entrance far below. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 丽水分行搭建省行指导、分行统筹、专人执行三级联动体系：</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "丽水分行搭建省行指导、分行统筹、专人执行三级联动体系：" verbatim.
+
+overall_soundscape: A low open-air city hum carries beneath a faint morning breeze; distant traffic rolls far below the tower with no close footsteps.
+
+non_diegetic_music: Sustained low strings at a slow tempo joined by sparse piano notes, gradually rising in volume.

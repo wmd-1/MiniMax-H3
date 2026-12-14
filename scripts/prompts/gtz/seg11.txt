@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, documentary style, a close-up frames a client representative nodding across the table while the bank officer's hand marks a line on the printed document; the camera holds a static shot as the pen comes to rest on the marked figure. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 对存量核心客户深挖交易潜力；</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "对存量核心客户深挖交易潜力；" verbatim.
+
+overall_soundscape: Soft paper friction, a subtle chair creak, and low room tone with no raised voices.
+
+non_diegetic_music: Sustained strings at a moderate tempo, thinning to two piano notes at the end.

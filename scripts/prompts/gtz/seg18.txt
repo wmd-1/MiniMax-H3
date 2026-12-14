@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, warm documentary style, a medium shot shows two employees role-playing a client conversation across a desk, one taking the client role and asking questions while the other explains a product sheet, teammates watching with encouraging nods; the camera arcs with small amplitude at slow speed around the desk until both faces are visible. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 经办人员层面提供操作培训、上门陪办，解决实操难题，保障首笔交易顺畅落地。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "经办人员层面提供操作培训、上门陪办，解决实操难题，保障首笔交易顺畅落地。" verbatim.
+
+overall_soundscape: Clear practice voices kept low, chair movements, paper handling, and light responsive murmurs from the observing teammates.
+
+non_diegetic_music: Sustained strings with a steady moderate pulse and a few brighter piano notes toward the end.

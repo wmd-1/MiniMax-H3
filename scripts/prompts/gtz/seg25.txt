@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, grand documentary style, an extreme wide sunlit shot shows the bank headquarters with the team standing together in the foreground, warm light spreading softly across the facade; the camera pulls out with small amplitude at slow speed and rises gently until the frame settles into a calm, expansive composition with the group small against the tower. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 三是拓展债券分销、理财代销、业务培训等多元合作，升级全面战略伙伴关系。</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "三是拓展债券分销、理财代销、业务培训等多元合作，升级全面战略伙伴关系。" verbatim.
+
+overall_soundscape: Broad open-air breeze over a distant city hum that gradually thins as the shot widens.
+
+non_diegetic_music: Slow sustained strings and widely spaced piano notes, gently fading out at the end.

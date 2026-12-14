@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, precise documentary style, a close-up of a computer monitor shows a client ledger in a spreadsheet, a staff member's finger sliding down a column of names and figures before stopping on one row; the camera pushes in with small amplitude at slow speed toward the highlighted row. An off-screen narrator (S1) with a calm, composed, measured Chinese voice says in an off-screen voiceover: <d>[Chinese] 重点潜力客户建立台账，标记资金、久期、风险偏好，</d> while remaining off-screen with lips completely closed. A clean white subtitle strip at the bottom center of the frame reads "重点潜力客户建立台账，标记资金、久期、风险偏好，" verbatim.
+
+overall_soundscape: Rapid keyboard taps, two mouse clicks, and a low office ventilation hum.
+
+non_diegetic_music: Low strings with a measured moderate rhythm and quiet piano notes underneath.
