@@ -75,6 +75,11 @@ services:
       # registry 精确命中的 ID 或自带 _overlay/overlay_manifest.json 的目录）
       - --model-path
       - Pika-Labs/Pika-H3-Flex
+      # /v1/models 返回的模型标识（id/root）。默认与 --model-path 相同，
+      # 部署时可用 SERVED_MODEL_NAME=xxx docker compose ... up -d 覆盖，
+      # 或写在同目录 .env 里。注意：只改 id/root，created 等字段仍由 SGLang 生成。
+      - --served-model-name
+      - ${SERVED_MODEL_NAME:-Pika-Labs/Pika-H3-Flex}
       - --model-variant
       - ref2va
       - --num-gpus
