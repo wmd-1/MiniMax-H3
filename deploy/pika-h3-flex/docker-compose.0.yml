@@ -79,7 +79,7 @@ services:
       # 部署时可用 SERVED_MODEL_NAME=xxx docker compose ... up -d 覆盖，
       # 或写在同目录 .env 里。注意：只改 id/root，created 等字段仍由 SGLang 生成。
       - --served-model-name
-      - ${SERVED_MODEL_NAME:-Pika-Labs/Pika-H3-Flex}
+      - ${SERVED_MODEL_NAME:-Helios}
       - --model-variant
       - ref2va
       - --num-gpus
@@ -135,6 +135,7 @@ services:
       - 'SGLANG_DIFFUSION_MODEL_OVERLAY_REGISTRY={"Pika-Labs/Pika-H3-Flex":{"overlay_repo_id":"/models/Pika-H3-Flex-overlay","overlay_revision":"2d8d5e4d81d2ad0ba4b0bbcf7049231bfbe3e9c2","source_revision":"3ff166447d5edb1406107ab8370c42000ce173e4"}}'
       - PYTHONDONTWRITEBYTECODE=1
       - SGLANG_HEALTH_CHECK_TIMEOUT=120
+      - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True,garbage_collection_threshold:0.8
 
     ports:
       - "30050:30010"

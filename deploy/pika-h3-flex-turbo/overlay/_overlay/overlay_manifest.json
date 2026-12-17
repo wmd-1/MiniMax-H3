@@ -1,0 +1,13 @@
+{
+  "source_model_id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+  "source_revision": "dcacd93a50f714ba1cd61c7ca2cc5f65e9a1ec60",
+  "materializer_version": "v1",
+  "custom_materializer": "_overlay/materialize.py",
+  "source_allow_patterns": [
+    "*.safetensors"
+  ],
+  "required_source_files": [
+    "pika_h3_flex_turbo_4step_fl2va.safetensors",
+    "pika_h3_flex_turbo_4step_ref2va.safetensors"
+  ]
+}

@@ -1,0 +1,156 @@
+# Pika-Labs/Pika-H3-Flex-Turbo-LoRA — SGLang（dev）· 实例 0 ｜ GPU 0,1 → 宿主 30054
+#
+# 用途：与 deploy/pika-h3-flex（Pika 官方 6 步 + renoise）做 A/B 对比。
+#       独立项目名/容器名/端口/缓存目录，up/down 不影响原 Pika 服务。
+#
+# ── 与 Pika 版的三处本质差异 ────────────────────────────────────────────────
+#   1. 适配器换成 turbo 权重（Pika 自带 flex 适配器不再加载；turbo 已把
+#      flex 强度 baked 进去：0.5 @2/4step、0.6 @8step_hd）。
+#   2. 采样契约从「6 步 renoise」改为「4 步 plain」（shift 6 FL2VA / 12 Ref2VA，
+#      audio 3.0），由 overlay 的 model_index.json 提供。
+#   3. 物化不再做 manifest/sha256 校验（turbo 没有 manifest.json），见
+#      ./overlay/_overlay/materialize.py 头部注释。
+#
+# ── ⚠️ 起服务之前必须先摸查（只读，不改镜像）────────────────────────────────
+#   turbo 权重是原生 fused 命名 + BF16 + 每模块 .alpha：
+#       diffusion_model.blocks.N.attn.qkv_proj / out_proj / mlp.fcN
+#   而 Pika 走的是 diffusers PEFT transformer_blocks.N.attn.to_{q,k,v} 再映射。
+#   下面三条 grep 决定这套 compose 能不能直接跑，还是要打镜像补丁：
+#
+#   docker run --rm --entrypoint bash video-sglang:dev -lc \
+#     "grep -rn 'dmd_denoising_steps' /sgl-workspace/sglang/python/sglang | head -30"
+#   docker run --rm --entrypoint bash video-sglang:dev -lc \
+#     "grep -rn 'renoise' /sgl-workspace/sglang/python/sglang | head -30"
+#   docker run --rm --entrypoint bash video-sglang:dev -lc \
+#     "grep -rln 'PikaH3Flex' /sgl-workspace/sglang/python/sglang; \
+#      grep -rn 'alpha' /sgl-workspace/sglang/python/sglang/multimodal_gen/runtime/layers/*lora* 2>/dev/null"
+#
+#   判读：method/步数是数据字段 + loader 支持 .alpha → 本文件可直接用；
+#         renoise 是唯一实现或名字不认 → 需要 FROM video-sglang:dev 打补丁重建。
+#
+# ── 三档步数 = 三套 overlay revision + 三套缓存目录 ─────────────────────────
+#   knots 写在物化出的 model_index.json 里，且物化产物带
+#   .sglang_overlay_materialized.json 标记，所以换档必须同时换：
+#     - SGLANG_DIFFUSION_MODEL_OVERLAY_REGISTRY 的 overlay_revision
+#     - TURBO_CACHE_DIR（默认 pika-turbo4，2 步用 pika-turbo2、8 步用 pika-turbo8）
+#     - TURBO_STEPS（2 / 4 / 8；2 步只有 ref2va 草稿档，不能起 fl2va 实例）
+#   base 组件是 hardlink，同盘不会真占三份 60GB。
+#
+# ── 端口 ───────────────────────────────────────────────────────────────────
+#   宿主机 30054 → 容器 30010（原 Pika 四实例占用 30050-30053）
+#
+# ── 请求契约 ───────────────────────────────────────────────────────────────
+#   num_inference_steps=4（8step_hd 可 6~8）；不要传 flow_shift / audio_flow_shift；
+#   不要 quality:"high"；--lora-merge-mode 保持 dynamic（不合并）。
+#   8 步以下音频会退化，对比时音频分轨评估。
+#
+# ── 离线要点（与 Pika 版一致）──────────────────────────────────────────────
+#   - turbo 权重 → 冒充 HF cache 快照 snapshots/dcacd93a…（= 上游 commit）
+#   - base → 冒充快照 42ed227e…；同时挂 /models/MiniMax-H3 供
+#     PIKA_H3_LOCAL_BASE 直接链接，物化时完全不经过 Hub
+#   - /model_nas/hf-cache 里必须有 hub/models--MiniMaxAI--MiniMax-H3/refs/main，
+#     缺了会在初始化时抛 OfflineModeIsEnabled
+#   - overlay 元数据随本目录 ./overlay/ 携带，registry 指向容器内该目录
+#   - 路径可用 TURBO_MODEL_DIR / H3_BASE_DIR / TURBO_CACHE_DIR / TURBO_HF_CACHE_DIR 覆盖
+
+name: pika-h3-flex-turbo-0
+
+services:
+  minimax-h3-turbo-0:
+    image: video-sglang:dev
+    build:
+      context: ../images
+      dockerfile: Dockerfile.sglang-dev
+    container_name: video-pt-0
+
+    ipc: host
+    pid: host
+    shm_size: 512gb
+    restart: unless-stopped
+
+    mem_limit: ${H3_SGL_MEM_LIMIT:-384g}
+    memswap_limit: ${H3_SGL_MEMSWAP_LIMIT:-386g}
+    mem_swappiness: 0
+    mem_reservation: ${H3_SGL_MEM_RESERVATION:-256g}
+
+    command:
+      - sglang
+      - serve
+      # 必须是注册表里的仓库 ID；传本地目录不会触发 overlay
+      - --model-path
+      - Pika-Labs/Pika-H3-Flex-Turbo-LoRA
+      # 对比基准是 ref2va（作者展示片也是 ref2va）；fl2va/t2va 实例去掉这两行
+      - --model-variant
+      - ref2va
+      - --num-gpus
+      - "2"
+      - --tp-size
+      - "2"
+      - --ulysses-degree
+      - "1"
+      # 不传 --lora-merge-mode：沿用 dynamic（不合并），turbo 权重本身是 BF16
+      - --performance-mode
+      - memory
+      - --layerwise-offload-components
+      - dit,text_encoder,vae
+      - --dit-offload-prefetch-size
+      - "1"
+      - --dit-layerwise-resident-layers
+      - "24"
+      - --enable-torch-compile
+      - "false"
+      - --host
+      - 0.0.0.0
+      - --port
+      - "30010"
+
+    volumes:
+      # HF cache 根（rw）：保存 refs/ 与 lock；与 Pika 实例共用，repo id 不同不冲突
+      - ${TURBO_HF_CACHE_DIR:-/model_nas/hf-cache}:/hf-cache:rw
+      # ① turbo 权重 → 冒充 HF cache 里该仓库的快照（commit = dcacd93a…）
+      - ${TURBO_MODEL_DIR:-/model_nas/models/pika-turbo-lora}:/hf-cache/hub/models--Pika-Labs--Pika-H3-Flex-Turbo-LoRA/snapshots/dcacd93a50f714ba1cd61c7ca2cc5f65e9a1ec60:ro
+      # ② base → 冒充快照（权重清单解析用）
+      - ${H3_BASE_DIR:-/model_nas/models/MiniMax-H3}:/hf-cache/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe:ro
+      # ②b 同一条 base 的普通路径：物化时 PIKA_H3_LOCAL_BASE 从这里链接
+      - ${H3_BASE_DIR:-/model_nas/models/MiniMax-H3}:/models/MiniMax-H3:ro
+      # ③ turbo overlay 元数据（随本目录携带，注意 revision 要与 env 里一致）
+      - ./overlay:/models/Pika-H3-Flex-Turbo-overlay:ro
+      # ④ 物化产物目录（可写；必须与 Pika 的 /sglang-cache/pika 分开）
+      - ${TURBO_CACHE_DIR:-/model_nas/sglang-cache/pika-turbo4}:/sglang-cache/pika-turbo4:rw
+      # 参考素材
+      - /data/minimax-h3:/data/minimax-h3:ro
+
+    environment:
+      - HF_HOME=/hf-cache
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+      - PIKA_H3_LOCAL_BASE=/models/MiniMax-H3
+      # 2 / 4 / 8；换档要同步改 overlay_revision 与 TURBO_CACHE_DIR
+      - TURBO_STEPS=${TURBO_STEPS:-4}
+      # 1 = 用 rank-32 lite 版（仅 4 步）；对比画质时建议先别开
+      - TURBO_LITE=${TURBO_LITE:-0}
+      - SGLANG_DIFFUSION_CACHE_ROOT=/sglang-cache/pika-turbo4
+      - 'SGLANG_DIFFUSION_MODEL_OVERLAY_REGISTRY={"Pika-Labs/Pika-H3-Flex-Turbo-LoRA":{"overlay_repo_id":"/models/Pika-H3-Flex-Turbo-overlay","overlay_revision":"turbo-lora-4step-v1","source_revision":"dcacd93a50f714ba1cd61c7ca2cc5f65e9a1ec60"}}'
+      - PYTHONDONTWRITEBYTECODE=1
+      - SGLANG_HEALTH_CHECK_TIMEOUT=120
+
+    ports:
+      - "30054:30010"
+
+    deploy:
+      resources:
+        reservations:
+          memory: ${H3_SGL_MEM_RESERVATION:-256g}
+          devices:
+            - driver: nvidia
+              # 换卡时改这里；必须写字符串
+              device_ids: ["0", "1"]
+              capabilities: [gpu]
+
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:30010/health').status==200 else 1)"]
+      interval: 30s
+      timeout: 30s
+      retries: 10
+      # 首启物化（链接 base 分区）+ 加载 transformer + 层卸载，A100+TP2 可能 >30min
+      start_period: 3600s
